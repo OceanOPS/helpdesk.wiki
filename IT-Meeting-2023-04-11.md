@@ -8,7 +8,7 @@
 * [ ] Revoir doc metadata (tableau): faire une liste de souhaits de modification. Analyser ce qui est à faire
 * [x] Finalize mooring classification from Ken's feedback
 * [x] UK map (for Emma)
-* [ ] TRUSTED monthly file to process
+* [x] TRUSTED monthly file to process
 * Glider monthly review
 
 ## AL

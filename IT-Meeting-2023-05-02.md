@@ -7,11 +7,13 @@
 * BaroUpgrade map
 
 ## MK
+* [ ] National Reports SOT
 * [ ] Moorings: Pirata, TAO, etc
 * [ ] Revoir doc metadata (tableau): faire une liste de souhaits de modification. Analyser ce qui est à faire
 * Glider monthly review
 
 ## AL
+* **CLS server migration May 3rd**
 * **DB migration**
 * _Code refactoring: new architecture_
 * _JSON-LD format for all_

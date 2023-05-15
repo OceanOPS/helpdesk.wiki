@@ -11,7 +11,7 @@ The columns refers to the different delay statistics
 * GDAC Average(h): Average time between data availability at DAC and data availability at GDAC
 * DAC Median(h): Median time between observation (i.e. Argo float surfacing) and data availability at DAC
 * GDAC Median(h): Median time between data availability at DAC and data availability at GDAC
-* # included observations: Number of observations used for the computation
-* # ignored observations: Number of observations excluded for the computation. Those observations are excluded _§§§§§_
+* #included observations: Number of observations used for the computation
+* #ignored observations: Number of observations excluded for the computation. Those observations are excluded _§§§§§_
 
 _§§§§§_ need to be clarified with the support of @anthoninlize and Mathieu Belbeoch

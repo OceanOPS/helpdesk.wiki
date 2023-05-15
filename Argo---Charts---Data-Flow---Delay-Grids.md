@@ -14,4 +14,4 @@ The columns refers to the different delay statistics
 * #included observations: Number of observations used for the computation
 * #ignored observations: Number of observations excluded for the computation. Those observations are excluded _§§§§§_
 
-_§§§§§_ need to be clarified with the support of @anthoninlize and Mathieu Belbeoch
+_§§§§§_: Need to be clarified with the support of @anthoninlize and Mathieu Belbeoch

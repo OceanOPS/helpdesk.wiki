@@ -1,6 +1,24 @@
 # IOC resolution notfications
 ## Deployment notification
+### The IOC Resolution
+IOC Resolution XX-6 ([IOC, 1999](https://www.ocean-ops.org/share/Argo/Doc/IOC_Resolution_XX-6.pdf)) requested Argo implementers to notify, reasonably in advance and through appropriate channels, any Argo float deployment in the high seas that might drift into Member States EEZ.
+### Implementation at OceanOPS
+To that end, Argo National Focal Points (NFPs) were designated by IOC Member States and WMO Members, following joint IOC-WMO circular letters, the latest is dated from 2016. The list and details of Argo NFPs is available at: http://www.ocean-ops.org/board?t=Argo&groupid=22 . Any update on Argo NFPs designation should be sent by IOC national delegations to the IOC secretariat: ioc-secretariat@unesco.org.
+### Notification details
+All Argo NFP receive a notification of any Argo deployment when float is notified at OceanOPS.
+
 ## EEZ notification
+### The IOC Resolution
+IOC Resolution EC-XLI.4 ([IOC, 2008](https://www.ocean-ops.org/share/Argo/Doc/XLI-4.pdf)) offered then the possibility to coastal states, through official request to IOC/UNESCO secretariat, to be formally and bilaterally notified of float drift into its EEZs by implementers. 
+The following Member States have made such a request: Argentina, Brazil, Chile, China, Ecuador, Egypt, Greece, India, Peru, Russia, Tunisia, Turkey.
+### Implementation at OceanOPS
+OceanOPS has implemented a warning system which is routinely checking the floats drift in these EEZs and generate reports for implementers so they can - when appropriate - notify the coastal state. The OceanOPS Information System routinely checks if any float's latest location is closer than 100
+nautical miles from the declared EEZs of these 12 coastal states (source: www.maritime boundaries.com). When the intersection matches (through a Geographical Information System analysis), the system logs the event for this float and the concerned coastal state.
+Every week, a summary report is sent to all concerned implementers, including all floats approaching a given coastal state, and contact details for the Argo NFPs. Implementer has the action to acknowledge receipt of this on the OceanOPS website, float per float, and take any required step (e.g., a bilateral notification). As long as this acknowledgment is not made, floats will continue to appear in the reports. If acknowledgment is made, the next iteration of the warning system will omit that float for that coastal state. A float is flagged once and only once for a
+given coastal state.
+### notification details.
+The notification is send to the Operation Manager of the program.
+The Argo National Focal Point of the 12 countries are registerd in the contact group "Argo National Focal Points".
 # DMQC feedbacks
 ## Min Max alerts
 ## Altimeters alerts

@@ -16,7 +16,7 @@ There is a typo in the call sign of this ship:
 The metadata of the ship are updated: 
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/9ad671bb-9720-4da3-93f2-e43ee87752df)
 ## Ship recommission 
-For any change of name, country, call sign, ... we recommend to create a historical record to keep track of the different ship attributes over its lifetime. 
+For any change of name, country, call sign, ... we recommend to create a historical record. The idea is to keep track of the different ship attributes over its lifetime. 
 The procedure is slightly different than a simple update: 
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/d84c0bf5-8a50-4e40-8115-fed6e51d9d35)
 This ship has been recommissionned, and changed its name, country and call sign. 

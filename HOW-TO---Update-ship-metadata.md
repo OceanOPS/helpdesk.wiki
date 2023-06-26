@@ -5,6 +5,7 @@ Before proceeding with the update, the user must identify the situation:
 - Or the ship has been recommissioned, and its name, country or call sign changed. In this case, the user will create a hsitorical record an register the current metadata of the ship. 
 
 The two procedures are slightly different, more details below. 
+
 To access the ship metadata editor, users have to be connected. 
 
 ## Adding/correcting ship metadata

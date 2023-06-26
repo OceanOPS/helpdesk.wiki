@@ -1,7 +1,7 @@
 # Management of ship metadata
 A ship is already registered in OceanOPS, but its metadata are not up-to-date.
 Before proceeding with the update, the user must identify the situation: 
-- Either it is a simple ship metadata update (metadata addition/correction). 
+- Either it is a [simple ship metadata update](https://github.com/OceanOPS/helpdesk/wiki/HOW-TO---Update-ship-metadata#ship-recommission) (metadata addition/correction). 
 - Or [the ship has been recommissioned](https://github.com/OceanOPS/helpdesk/wiki/HOW-TO---Update-ship-metadata#ship-recommission), and its name, country or call sign changed. In this case, the user will create a hsitorical record an register the current metadata of the ship. 
 
 The two procedures are slightly different, more details below. 

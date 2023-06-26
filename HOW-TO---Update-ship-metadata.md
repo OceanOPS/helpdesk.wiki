@@ -4,7 +4,7 @@ Before proceeding with the update, the user must identify the situation:
 - Either it is a [simple ship metadata update](https://github.com/OceanOPS/helpdesk/wiki/HOW-TO---Update-ship-metadata#addingcorrecting-ship-metadata) (metadata addition/correction). 
 - Or [the ship has been recommissioned](https://github.com/OceanOPS/helpdesk/wiki/HOW-TO---Update-ship-metadata#ship-recommission), and its name, country or call sign changed. In this case, the user will create a historical record an register the current metadata of the ship. 
 
-The two procedures are slightly different, more details below. 
+The two procedures are slightly different and allow OceanOPS to have up-to-date ship metadata while keeping track of the historical attributes. 
 
 To access the ship metadata editor, users have to be connected. 
 

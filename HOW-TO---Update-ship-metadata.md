@@ -42,7 +42,7 @@ Example: This ship has been recommissionned, and changed its name, country and c
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/870a8e06-d24d-4421-bc4a-e74cdc1612f1)
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/093d6309-e53f-4f89-99bf-87ac7be5198c)
 
-The ship metadata are up-to-date, and the historical record (with previous name, country and call sign) registered in the system (see the "Info" and "History" tabs of the Inspect window): 
+The ship metadata are up-to-date, and the historical record (with previous name, country and call sign) is registered in the system (see the "Info" and "History" tabs of the Inspect window): 
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/acde2088-851b-4e1b-9dac-a89bf23ee4e6)
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/482baccb-594c-42e8-994e-5418306344c1)
 

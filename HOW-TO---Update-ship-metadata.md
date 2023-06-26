@@ -1,12 +1,14 @@
 # Management of ship metadata
-There are two possibilities for which users need to update ship metadata: 
-- Either to add/correct metadata. This is a simple ship metadata update. 
-- Or after a recommission. This will trigger the registration of a historical record and the update of the current ship metadata
+A ship is already registered in OceanOPS, but its metadata are not up-to-date.
+Before proceeding with the update, the user must identify the situation: 
+- Either it is a simple ship metadata update (metadata addition/correction). 
+- Or the ship has been recommissioned, and its name, country or call sign changed. In this case, the user will create a hsitorical record an register the current metadata of the ship. 
 
 To access the ship metadata editor, users have to be connected. 
 
 ## Adding/correcting ship metadata
-There is a typo in the call sign of this ship: 
+The metadata recorded on a ship is incorrect (or missing) and must be corrected (or added). 
+Example: There is a typo in the call sign of this ship: 
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/62542788-b2b3-44c4-aff1-419ae38a0f60)
 - Click on the "Edit" button on the bottom right of the Inspect window
 - Update the field as required (here, the call sign) and click on "Save":

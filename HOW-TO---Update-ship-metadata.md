@@ -16,18 +16,28 @@ There is a typo in the call sign of this ship:
 The metadata of the ship are updated: 
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/9ad671bb-9720-4da3-93f2-e43ee87752df)
 ## Ship recommission 
-For any change of name, country, call sign, ... we recommend to create a historical record. The idea is to keep track of the different ship attributes over its lifetime. 
-The procedure is slightly different than a simple update: 
+For any change of name, country, call sign, ... over ship lifetime, we recommend to create a historical record. The idea is to keep track of the different ship attributes. 
+The procedure is slightly different than a simple update. 
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/d84c0bf5-8a50-4e40-8115-fed6e51d9d35)
+
 This ship has been recommissionned, and changed its name, country and call sign. 
 - Click on the "Edit" button on the bottom right of the Inspect window
 - Click on the "Recommission" button on the top right of the Ship editor window
+
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/224a9c16-adb0-4b4e-a00c-17b8de11ef2c)
+
 - Enter a recommission date (will be the "start date" of the new record and the "end date" of the previous one)
+
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/c9d0f831-bdd1-4d3f-b9a8-23b03169b388)
+
 - Enter the new ship metadata, click on "Save": 
+
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/870a8e06-d24d-4421-bc4a-e74cdc1612f1)
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/093d6309-e53f-4f89-99bf-87ac7be5198c)
+
+The ship metadata are up-to-date, and the historical record (with previous name, country and call sign) registered in the system: 
+![image](https://github.com/OceanOPS/helpdesk/assets/74649916/acde2088-851b-4e1b-9dac-a89bf23ee4e6)
+![image](https://github.com/OceanOPS/helpdesk/assets/74649916/482baccb-594c-42e8-994e-5418306344c1)
 
 
 

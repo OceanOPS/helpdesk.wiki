@@ -24,6 +24,7 @@ The metadata of the ship are updated:
 For any change of name, country, call sign, ... over ship lifetime, we recommend to create a historical record. The idea is to keep track of the different ship attributes in the OceanOPS database. 
 
 The procedure is slightly different than a simple update. 
+
 Example: This ship has been recommissionned, and changed its name, country and call sign. 
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/d84c0bf5-8a50-4e40-8115-fed6e51d9d35)
 

@@ -11,7 +11,7 @@ To access the ship metadata editor, users have to be connected.
 ## Adding/correcting ship metadata
 The metadata recorded on a ship is incorrect (or missing) and must be corrected (or added). 
 
-Example: There is a typo in the call sign of this ship: 
+Example: The call sign registered for this ship is wrong, the user has to correct it (ABCD -> EFGH):  
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/62542788-b2b3-44c4-aff1-419ae38a0f60)
 - Click on the "Edit" button on the bottom right of the Inspect window
 - Update the field as required (here, the call sign) and click on "Save":

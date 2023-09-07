@@ -11,6 +11,7 @@ All Argo NFP receive a notification of any Argo deployment when float is notifie
 ### The IOC Resolution
 IOC Resolution EC-XLI.4 ([IOC, 2008](https://www.ocean-ops.org/share/Argo/Doc/XLI-4.pdf)) offered then the possibility to coastal states, through official request to IOC/UNESCO secretariat, to be formally and bilaterally notified of float drift into its EEZs by implementers. 
 The following Member States have made such a request: Argentina, Brazil, Chile, China, Ecuador, Egypt, Greece, India, Peru, Russia, Tunisia, Turkey.
+
 ### Implementation at OceanOPS
 OceanOPS has implemented a warning system which is routinely checking the floats drift in these EEZs and generate reports for implementers so they can - when appropriate - notify the coastal state. The OceanOPS Information System routinely checks if any float's latest location is closer than 100
 nautical miles from the declared EEZs of these 12 coastal states (source: www.maritime boundaries.com). When the intersection matches (through a Geographical Information System analysis), the system logs the event for this float and the concerned coastal state.

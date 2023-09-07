@@ -27,7 +27,7 @@ Arg* entina,
 # How to update an Argo National Focal Point
 When the information of a new Argo NFP is received, generaly along with an official letter: 
 * An email should be send to IOC to request the update of their list.
-* The user group "argo national focal point" is also updated in the OceanOPS data base.
+* The user group "Argo National Focal Point" is also updated in the OceanOPS data base.
 > * note that for EEZ notification, the "Argo National Focal Point" user group is used.
 * The mailing list "argo-notif@groups.wmo.int" is updated too.
 

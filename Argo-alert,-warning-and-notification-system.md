@@ -5,7 +5,7 @@ IOC Resolution XX-6 ([IOC, 1999](https://www.ocean-ops.org/share/Argo/Doc/IOC_Re
 ### Implementation at OceanOPS
 To that end, Argo National Focal Points (NFPs) were designated by IOC Member States and WMO Members, following joint IOC-WMO circular letters, the latest is dated from 2016. The list and details of Argo NFPs is available at: http://www.ocean-ops.org/board?t=Argo&groupid=22 . Any update on Argo NFPs designation should be sent by IOC national delegations to the IOC secretariat: ioc-secretariat@unesco.org.
 ### Notification details
-All Argo NFP receive a notification of any Argo deployment when float is notified at OceanOPS.
+All Argo NFP receive a notification of any Argo deployment when float is notified at OceanOPS through the mailing list argo-notif@ocean-ops.org.
 
 ## EEZ notification
 ### The IOC Resolution
@@ -19,7 +19,7 @@ Every week, a summary report is sent to all concerned implementers, including al
 given coastal state.
 ### Notification details.
 The notification is send to the Operation Manager of the program.
-The Argo National Focal Point contact details of the 12 countries are registerd in the Argo National Focal Point user group.
+The Argo National Focal Point contact details of the 12 countries are registerd in the [Argo National Focal Point user group.](http://www.ocean-ops.org/board?t=Argo&groupid=22).
 # DMQC feedbacks
 ## Min Max alerts
 ## Altimeters alerts

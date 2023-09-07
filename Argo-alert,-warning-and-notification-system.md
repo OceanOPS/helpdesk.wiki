@@ -19,7 +19,7 @@ Every week, a summary report is sent to all concerned implementers, including al
 given coastal state.
 ### Notification details.
 The notification is send to the Operation Manager of the program.
-The Argo National Focal Point contact details of the 12 countries are registerd in the [Argo National Focal Point user group.](http://www.ocean-ops.org/board?t=Argo&groupid=22).
+The Argo National Focal Point contact details of the 12 countries are registerd in the [Argo National Focal Point user group](http://www.ocean-ops.org/board?t=Argo&groupid=22).
 # DMQC feedbacks
 ## Min Max alerts
 ## Altimeters alerts

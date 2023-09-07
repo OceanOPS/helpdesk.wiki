@@ -20,11 +20,9 @@ Arg* entina,
 * Turkey.
 
 # Where to find the information
-Argo National Focal point are shared and manage by IOC and OceanOPS.
-
-Argo NFP list is available on OceanOPS at: http://www.ocean-ops.org/board?t=Argo&groupid=22.
-
-IOC can also provide this information on request at ioc-secretariat@unesco.org.
+* Argo National Focal point are shared and manage by IOC and OceanOPS.
+* Argo NFP list is available on OceanOPS at: http://www.ocean-ops.org/board?t=Argo&groupid=22.
+* IOC can also provide this information on request at ioc-secretariat@unesco.org.
 
 # How to update an Argo National Focal Point
 When the information of a new Argo NFP is received, generaly along with an official letter: 

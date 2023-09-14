@@ -10,9 +10,9 @@ To better assess the implementation of the Argo BGC network, we split it into 5 
 ## Argo BGC
 This is the most inclusive network at the moment. Any float carrying at least one BGC sensor is considered as part of the Argo BGC network.
 ## T/S/O2 only
-Float carrying a dissolved oxygen sensor only (in adition to a CTD) is considered as part of the "T/S/O2 network".
+Float carrying a dissolved oxygen sensor only (in addition to a CTD) is considered as part of the "T/S/O2 network".
 ## Dissolved oxygen sensor
-Float carrying a dissolved oxygen sensor.
+Float carrying at least a dissolved oxygen sensor (in addition to a CTD). 
 ## Argo BGC - multiparam
 Argo BGC floats carrying only dissolved oxygen sensor (in addition to a CTD), are excluded from the "Argo BGC - multiparam" network. Note that in rare cases, "Argo BGC - multiparam" floats only measure one BGC parameters (e.g. only a nitrate, PH or irradiance sensor on board, in a addition to the CTD).
 ## Argo BGC - full

@@ -1,7 +1,7 @@
-In this page we describing and explaining the multiple indicators available on the OceanOPS website for all programs.
+In this page we are describing and explaining the multiple elements available on the OceanOPS website for all programs.
 
 # Argo
-## Argo networks > Argo global
+## [Argo networks](https://github.com/OceanOPS/helpdesk/wiki/Argo-networks)
 ## Argo networks > Argo 2020
 ## Argo networks > Argo core
 ## Argo networks > Argo BGC

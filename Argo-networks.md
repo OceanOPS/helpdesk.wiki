@@ -5,7 +5,7 @@ In this section we detail the definitions of the different Argo networks
 # Argo core
 # Argo deep
 # Argo BGC
-Argo BGC measures the following parameters : chla, suspended particules, nitrate, oxygen, pH, downwelling irradiance in addition to temperature and salinity. To better assess the implementation of the Argo BGC network, we split it into sub-networks described below.
+Argo BGC can measures the following parameters : chla, suspended particules, nitrate, oxygen, pH and downwelling irradiance in addition to temperature and salinity. To better assess the implementation of the Argo BGC network, we split it into sub-networks described below.
 ## Argo BGC
 Any Argo float measuring at least one BGC parameter  is considered as part of the "Argo BGC" network.
 ## Dissolved oxygen sensor (Argo O2)

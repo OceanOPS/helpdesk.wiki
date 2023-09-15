@@ -17,6 +17,7 @@ Any Argo float measuring at least one BGC parameter and not included in the "Arg
 ## Argo BGC - full
 Any Argo float measuring at least 4 BGC parameters is considered as part of the "Argo BGC - full" network. 
 ## Argo GO-BGC
+Any float deployed by one of the US GO-BGC programs is part of the network "Argo GO-BGC".
 # Argo equivalent
 A profiling float funded and operated through ad hoc or research projects, not necessarily complying with Argo best practices for sampling, but sharing data according to Argo standard and complying with Argo notification regimes. Extra sensors can be piloted, but all data must be made available without any restriction.
 # Argo coastal

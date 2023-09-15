@@ -15,7 +15,7 @@ Any Argo float measuring only oxygen as extra parameter is considered as part of
 ## Argo BGC - multiparam
 Any Argo float measuring at least one BGC parameter and not included in the "Argo O2 only" network, is considered as part of the "Argo BGC - multiparam" network. In rare cases, "Argo BGC - multiparam" floats may only measure one BGC parameter (e.g., only a nitrate, pH, or irradiance sensor on board, in addition to the CTD).
 ## Argo BGC - full
-Any Argo float measuring at least 4 BGC parameters is considered as part of the "Argo BGC - full" network. 
+Any Argo float measuring at least 5 BGC parameters is considered as part of the "Argo BGC - full" network. 
 ## Argo GO-BGC
 Any float deployed by one of the US GO-BGC programs is part of the network "Argo GO-BGC".
 # Argo equivalent

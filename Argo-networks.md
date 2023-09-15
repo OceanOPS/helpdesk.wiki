@@ -5,18 +5,18 @@ In this section we detail the definitions of the different Argo networks
 # Argo core
 # Argo deep
 # Argo BGC
-Argo BGC measures the following parameters chla, suspended particules, nitrate, oxygen, ph, irradiance.
+Argo BGC measures the following parameters chla, suspended particules, nitrate, oxygen, pH, downwelling irradiance.
 To better assess the implementation of the Argo BGC network, we split it into 5 networks.
 ## Argo BGC
-This is the most inclusive network at the moment. Any float carrying at least one BGC sensor is considered as part of the Argo BGC network.
-## T/S/O2 only (Argo O2 Only)
-Float carrying a dissolved oxygen sensor only (in addition to a CTD) is considered as part of the "T/S/O2 network".
+Any Argo float measuring at least one BGC parameter  is considered part of the "Argo BGC" network.
 ## Dissolved oxygen sensor (Argo O2)
-Float carrying at least a dissolved oxygen sensor (in addition to a CTD). 
+Any float measuring at least oxygen is considered as part of the "Argo O2" network.  
+## T/S/O2 only (Argo O2 Only)
+Any float measuring only oxygen and salinity is considered as part of the "Argo O2 only" network. 
 ## Argo BGC - multiparam
-Argo BGC floats carrying only dissolved oxygen sensor (in addition to a CTD), are excluded from the "Argo BGC - multiparam" network. Note that in rare cases, "Argo BGC - multiparam" floats only measure one BGC parameters (e.g. only a nitrate, PH or irradiance sensor on board, in a addition to the CTD).
+Any float measuring at least one BGC parameter and not included in the Argo "Argo O2 only" network, is considered as part of the "Argo BGC - multiparam" network. In rare cases, "Argo BGC - multiparam" floats may only measure one BGC parameter (e.g., only a nitrate, pH, or irradiance sensor on board, in addition to the CTD).
 ## Argo BGC - full
-Float measuring more than 4 BGC parameters are part of the "Argo BGC - full" network.
+Any float measuring at least 4 BGC parameters is considered as part of the "Argo BGC - full" network. 
 ## Argo equivalent
 ## Argo coastal
 ## Euro Argo

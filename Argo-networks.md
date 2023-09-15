@@ -9,7 +9,7 @@ Argo BGC measures the following parameters chla, suspended particules, nitrate, 
 To better assess the implementation of the Argo BGC network, we split it into 5 networks.
 ## Argo BGC
 This is the most inclusive network at the moment. Any float carrying at least one BGC sensor is considered as part of the Argo BGC network.
-## T/S/O2 only (Argo 02 Only)
+## T/S/O2 only (Argo O2 Only)
 Float carrying a dissolved oxygen sensor only (in addition to a CTD) is considered as part of the "T/S/O2 network".
 ## Dissolved oxygen sensor (Argo O2)
 Float carrying at least a dissolved oxygen sensor (in addition to a CTD). 

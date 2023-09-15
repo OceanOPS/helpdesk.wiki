@@ -9,13 +9,13 @@ Argo BGC measures the following parameters : chla, suspended particules, nitrate
 ## Argo BGC
 Any Argo float measuring at least one BGC parameter  is considered as part of the "Argo BGC" network.
 ## Dissolved oxygen sensor (Argo O2)
-Any float measuring at least oxygen is considered as part of the "Argo O2" network.  
+Any Argo float measuring at least oxygen is considered as part of the "Argo O2" network.  
 ## T/S/O2 only (Argo O2 Only)
-Any float measuring only oxygen as extra parameter is considered as part of the "Argo O2 only" network. 
+Any Argo float measuring only oxygen as extra parameter is considered as part of the "Argo O2 only" network. 
 ## Argo BGC - multiparam
-Any float measuring at least one BGC parameter and not included in the "Argo O2 only" network, is considered as part of the "Argo BGC - multiparam" network. In rare cases, "Argo BGC - multiparam" floats may only measure one BGC parameter (e.g., only a nitrate, pH, or irradiance sensor on board, in addition to the CTD).
+Any Argo float measuring at least one BGC parameter and not included in the "Argo O2 only" network, is considered as part of the "Argo BGC - multiparam" network. In rare cases, "Argo BGC - multiparam" floats may only measure one BGC parameter (e.g., only a nitrate, pH, or irradiance sensor on board, in addition to the CTD).
 ## Argo BGC - full
-Any float measuring at least 4 BGC parameters is considered as part of the "Argo BGC - full" network. 
+Any Argo float measuring at least 4 BGC parameters is considered as part of the "Argo BGC - full" network. 
 ## Argo equivalent
 ## Argo coastal
 ## Euro Argo

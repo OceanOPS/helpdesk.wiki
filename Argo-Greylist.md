@@ -12,5 +12,11 @@ PLATFORM_CODE,PARAMETER_NAME,START_DATE,END_DATE,QUALITY_CODE,COMMENT,DAC
 5905258,PSAL,20220901,,4,sensor problem,AO
 5905260,PSAL,20211125,,4,sensor failure,AO
 
+Note that the greylist do not include the floats in Alerts due to "min/max" test (Run by Coriolis) and "Altimetry" test (run by cls) until the DAC investigates on each float and decide to put or not the float in its greylists.
+
+
+
+
+
 
  

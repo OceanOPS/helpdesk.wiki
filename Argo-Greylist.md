@@ -1,4 +1,4 @@
-Argo maintained a greylist file (https://data-argo.ifremer.fr/ar_greylist.txt) listing the floats that should be taken off the fleet due to bad data.  
+Argo maintained a greylist file (https://data-argo.ifremer.fr/ar_greylist.txt) listing the floats that should be taken off the fleet due to bad data. 
 This greylist file is currently the concatenation of the greylist files from all the DAC.
 
 On a daily basis, OceanOPS load this grey list to flag the floats consequently and not count them in the statistics (data flow, density, coverage, etc.).

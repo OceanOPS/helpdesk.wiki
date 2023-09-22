@@ -22,7 +22,11 @@ The notification is send to the Operation Manager of the program.
 The Argo National Focal Point contact details of the 12 countries are registerd in the [Argo National Focal Point user group](http://www.ocean-ops.org/board?t=Argo&groupid=22).
 # DMQC feedbacks
 ## Min Max alerts
+Coroilis is running on a hourly basis on every new profile reaching the GDAC a analysis called "min/max analysis" where every T and S measurement of the profile is compared to a min and max value for this lat, lon and depth.
+
 ## Altimeters alerts
 # Other alerts, warnings and notifications
 ## Deployment plan reminder
+## No data (to be implemented)
+OceanOPS produce an alert for floats registered (i.e. notified at OceanOPS), with deployment date older than 2 months and not producing data. Floats with the "Ice_detection software" are excluded from the alerts.
 ## Metadata warnings

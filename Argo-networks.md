@@ -23,6 +23,7 @@ Any float deployed by one of the US GO-BGC programs is part of the network "Argo
 # Argo equivalent
 A profiling float funded and operated through ad hoc or research projects, not necessarily complying with Argo best practices for sampling, but sharing data according to Argo standard and complying with Argo notification regimes. Extra sensors can be piloted, but all data must be made available without any restriction.
 # Argo coastal
+The Argo Coastal Network group together the floats design for coastal (shallow water) operation. Any Float model finishing with "_C" is part of the Argo coastal network.
 # Euro Argo
 The Euro Argo network include all floats operated by the members of the EuroArgo ERIC.
 # Non-Argo

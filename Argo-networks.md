@@ -24,5 +24,6 @@ Any float deployed by one of the US GO-BGC programs is part of the network "Argo
 A profiling float funded and operated through ad hoc or research projects, not necessarily complying with Argo best practices for sampling, but sharing data according to Argo standard and complying with Argo notification regimes. Extra sensors can be piloted, but all data must be made available without any restriction.
 # Argo coastal
 # Euro Argo
+The Euro Argo network include all floats operated by the members of the EuroArgo ERIC.
 # Non-Argo
 Profiling floats operated at regional (e.g. micro floats for hurricane tracking), national or international level (e.g. Earthscope oceans11) not complying with any best practices for sampling, having other sensors (e.g. passive acoustic) not complying with the Argo framework. These floats are not part of Argo and therefore not allowed to put the Argo sticker. Some of these floats share data (e.g. on the Global Telecommunication System of WMO), which can be very important for some operational users, and consequently needs to be monitored by OceanOPS.

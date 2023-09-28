@@ -5,7 +5,7 @@ In this page we are describing and explaining the multiple elements available on
 ## [Alerts, Warnings and notification system](https://github.com/OceanOPS/helpdesk/wiki/Argo-alert,-warning-and-notification-system)
 ## [Argo Greylist](https://github.com/OceanOPS/helpdesk/wiki/Argo-Greylist)
 ## [Argo Auxilliary](https://github.com/OceanOPS/helpdesk/wiki/Argo-aux)
-## [Argo index files](https://github.com/OceanOPS/helpdesk/wiki/index files) 
+## [Argo index files](https://github.com/OceanOPS/helpdesk/wiki/index-files)
 ## Argo Chart 
 ### Summary
 ### Implementation

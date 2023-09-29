@@ -1,6 +1,7 @@
 # Argo files
 ## Index files
 Argo data management produces several index files easy to read by users. In this section we are reviewing the uses of the several indexes files by OceanOPS.
+
 ### ar_index_global_prof.txt
 File can be found here: https://data-argo.ifremer.fr/ar_index_global_prof.txt
 

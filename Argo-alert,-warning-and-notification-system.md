@@ -22,9 +22,14 @@ The notification is send to the Operation Manager of the program.
 The Argo National Focal Point contact details of the 12 countries are registerd in the [Argo National Focal Point user group](http://www.ocean-ops.org/board?t=Argo&groupid=22).
 # DMQC feedbacks
 ## Min Max alerts
-Coroilis is running on a hourly basis on every new profile reaching the GDAC a analysis called "min/max analysis" where every T and S measurement of the profile is compared to a min and max value for this lat, lon and depth.
+Coriolis is running on a hourly basis on every new profile reaching the GDAC a analysis called "min/max analysis" where every T and S measurement of the profile is compared to a min and max value for this lat, lon and depth.
+On a monthly basis, Coriolis provide OceanOPS a list of the profile in alert. OceanOPS process this file to send warnings to DMO attached to the float or to the program if no DMO is attached to the float. 
+In the near future, warrning will be send to DMCP.
+DMO then have the capacity to report about the alert on the OceanOPS website.
 
 ## Altimeters alerts
+Every 6 months, CLS produced an analyses called "Altimeters analysis" where sea surface high is computed from T/S profiles and compared to altimetery. This list is process similarly to Min/Max analysis and alerts are send to DMO/DMCP by OceanOPS.
+
 # Other alerts, warnings and notifications
 ## Deployment plan reminder
 ## No data (to be implemented)

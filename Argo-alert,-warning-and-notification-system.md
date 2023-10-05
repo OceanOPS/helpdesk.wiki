@@ -28,7 +28,7 @@ In the near future, warrning will be send to DMCP.
 DMO then have the capacity to report about the alert on the OceanOPS website.
 
 ## Altimeters alerts
-Every 6 months, CLS produced an analyses called "Altimeters analysis" where sea surface high is computed from T/S profiles and compared to altimetery. This list is process similarly to Min/Max analysis and alerts are send to DMO/DMCP by OceanOPS.
+Every 6 months, CLS produced an analyses called "Altimeters analysis" where sea surface high is computed from T/S profiles and compared to altimetery. Profiles that doesn't pass the comparison are put it alert. The list of alert profile is send by CLS to OceanOPS and processed by OceanOPS similarly to the "Min/Max analysis" in order to warn DMO/DMCP of the concerned floats.
 
 # Other alerts, warnings and notifications
 ## Deployment plan reminder

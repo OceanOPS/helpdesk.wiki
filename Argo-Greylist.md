@@ -14,6 +14,8 @@ PLATFORM_CODE,PARAMETER_NAME,START_DATE,END_DATE,QUALITY_CODE,COMMENT,DAC
 
 Note that the greylist do not include the floats in Alerts due to "min/max" test (Run by Coriolis) and "Altimetry" test (run by cls) until the DAC investigates on each float and decide to put or not the float in its greylists.
 
+Note also that we need to figure out if OceanOPS is considering the end_date or not. A doute still exist at the time we are writting down those line.
+
 
 
 

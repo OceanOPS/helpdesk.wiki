@@ -6,6 +6,7 @@ In this page we are describing and explaining the multiple elements available on
 ## [Argo Greylist](https://github.com/OceanOPS/helpdesk/wiki/Argo-Greylist)
 ## [Argo Auxilliary](https://github.com/OceanOPS/helpdesk/wiki/Argo-aux)
 ## [Argo index files](https://github.com/OceanOPS/helpdesk/wiki/index-files)
+## [Argo deployment plan procedure](https://github.com/OceanOPS/helpdesk/wiki/Argo-deployment-plan-procedures) 
 ## Argo Chart 
 ### Summary
 ### Implementation

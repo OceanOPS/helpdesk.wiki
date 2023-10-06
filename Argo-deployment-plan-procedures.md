@@ -10,11 +10,11 @@ It is important to have in mind that notification and plan can be decorrelated. 
 Note that the initial deployment date needed to request a WMOID is used to remove unused WMOIDs after 2 years without notification
 
 ## csv upload
-It is also possible to register plan without requesting WMO IDs before.
-In this case, csv file is similar to the above. Upload of the csv will deliver a reference starting with TMP (instead of the WMO ID).
-To update and create new plans, it is requested to deleat all previous plans and upload the new csv. OceanOPS must assist on this.
-As for every float, to notify a deployment, a WMO ID is requested. Meaning that before the creation of the meta.nc operator must request an id through the request id.
-This procedure make sens for program or aggregation of program managing many float and changing plan frequently.
-This is not the standard procedure. This procedure request the support of OceanOPS.
+* It is also possible to register plan without requesting WMO IDs before. 
+* In this case, upload the csv file similar to the above (without the WMO ID column). The ipload of the csv will deliver a reference starting with TMP (instead of the WMO ID). 
+* To update and create new plans, it is requested to deleat all previous plans and upload the new csv. OceanOPS shall assist on this.
+* As for every float, to notify a deployment, a WMO ID is requested. Meaning that before the creation of the meta.nc operator must request an id through the request id.
+* This procedure make sens for program or aggregation of program managing many floats and re-planning deployment very frequently (e.g. GO-BGC).
+* This is not the standard procedure. This procedure request the support of OceanOPS.
 
 

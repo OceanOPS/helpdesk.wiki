@@ -6,7 +6,7 @@ Argo data management produces several index files easy to read by users. In this
 File can be found here: https://data-argo.ifremer.fr/ar_index_global_prof.txt
 
 ### argo_synthetic-profile_detailled_index.txt
-File can be found here: https://data-argo.ifremer.fr/argo_synthetic-profile_detailled_index.txt
+File can be found here: https://data-argo.ifremer.fr/etc/argo_synthetic-profile_detailled_index.txt
 OceanOPS extract from the synthetic profile the "parameter_data_mode" and the "parameter_quality" to plot data quality charts.
 
 ### Argo_profile_detailed_index.txt 

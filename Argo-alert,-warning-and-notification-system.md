@@ -18,7 +18,7 @@ nautical miles from the declared EEZs of these 12 coastal states (source: www.ma
 Every week, a summary report is sent to all concerned implementers, including all floats approaching a given coastal state, and contact details for the Argo NFPs. Implementer has the action to acknowledge receipt of this on the OceanOPS website, float per float, and take any required step (e.g., a bilateral notification). As long as this acknowledgment is not made, floats will continue to appear in the reports. If acknowledgment is made, the next iteration of the warning system will omit that float for that coastal state. A float is flagged once and only once for a
 given coastal state.
 ### Notification details.
-The notification is send to the Operation Manager of the program.
+The notification is send to the Program Manager of the program.
 The Argo National Focal Point contact details of the 12 countries are registerd in the [Argo National Focal Point user group](http://www.ocean-ops.org/board?t=Argo&groupid=22).
 # DMQC feedbacks
 ## Min Max alerts

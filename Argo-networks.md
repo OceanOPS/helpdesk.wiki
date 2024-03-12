@@ -26,5 +26,7 @@ A profiling float funded and operated through ad hoc or research projects, not n
 The Argo Coastal Network group together the floats design for coastal (shallow water) operation. Any Float model finishing with "_C" is part of the Argo coastal network.
 # Euro Argo
 The Euro Argo network include all floats operated by the members of the EuroArgo ERIC.
+# TPOS (Tropical Pacific Observing System)
+
 # Non-Argo
 Profiling floats operated at regional (e.g. micro floats for hurricane tracking), national or international level (e.g. Earthscope oceans11) not complying with any best practices for sampling, having other sensors (e.g. passive acoustic) not complying with the Argo framework. These floats are not part of Argo and therefore not allowed to put the Argo sticker. Some of these floats share data (e.g. on the Global Telecommunication System of WMO), which can be very important for some operational users, and consequently needs to be monitored by OceanOPS.

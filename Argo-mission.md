@@ -1,11 +1,11 @@
 # Argo targets
 ## Background
-It is important to understand that the evolution of the argo program toward OneArgo has modified and complexify the design and target used to monitor the program. At the time of writing (2024) we are in a transition phase toward OneArgo monitoring.
+The evolution of the argo program toward OneArgo has modified and complexify the design and target used by OceanOPS to monitor the program. At the time of writing (2024) we are in a transition phase toward OneArgo monitoring.
 
 ## Definitions
 A **design** is the traduction of the scientific objectives into an operational implementation of the program (e.g. "*to acheive the scientific objective of the Argo program we need to implement such design*").
 
-A **target** is the numerical objective toward the completness of the design. A target always refers to a design, a region and a network.
+A **target** is the numerical objective toward the completness of the design. A target always refers to a design, a region and a network. Here we are differentiating the communication with the implementation target. While communication target are used to impact the audience with roung numbers, the implementation target are computed from the design. Below "target" refers to implementation target unless we explicitly refer to "communication target".
 
 In this page, a **network** refers to the regroupement by float capacity (BGC, Core, Deep).
 
@@ -15,9 +15,9 @@ This page aim to define the different elements participating to the monitoring o
 
 ## Former design and targets
 ### The initial Argo design
-Temperature and salinity profiles over the 2km of the ice free global ocean spacing of 3000km on a 10 days interval.
+Design: Temperature and salinity profiles over the 2km of the ice free global ocean spacing of 3000km on a 10 days interval.
 
-This design result in a target of **3085 operational core floats** drifting permanently over the ocean. Note that the 3000 float target was an communication objectives (not the real implementation objectif).
+This result in a target of **3085 operational core floats** drifting permanently over the ocean. Note that the target of 3000 floats was an communication objectives (not the real implementation objectif).
 * Atlantic: 793 floats
 * Indian: 697 floats
 * Pacific Ocean: 1595 floats
@@ -30,6 +30,7 @@ This extension added:
 * Southern Ocean: 376 floats
 * Arctic Ocean: 69 floats
 * Marginal Seas: 226 floats
+
 Leading to a target of **3756 core floats**.
 
 ### The Argo 2020 design
@@ -37,28 +38,47 @@ The program extended it implementation objectif toward a double float density in
 This extention added:
 * WBC: 461 floats
 * Tropical regions: 318 floats
+
 Leading to a target of **922 core floats in the WBC** and **636 core floats in the tropical regions**.
 This is currently identify by **`(2020)`** in the implementation section of the KPI.
 
-### Argo Global
+### Note on the Argo Global Network
 Argo Global is a design (see above) and also a network that include all floats (Core, BGC, Deep, Argo Eq.).
 Note that Argo Core is a network that consider only core floats.
 
 ## OneArgo design and targets
-OneArgo design is the combination of the two design `Argo Global` and `Argo 2020` (see above) and the design ofthe new mission of Argo (deep and BGC).
+OneArgo design is the combination of the two design `Argo Global` and `Argo 2020` (see above) and the design of the new missions of Argo (deep and BGC).
 
 ### OneArgo BGC design and target.
 Design: A full (i.e. T/S/Chla/Optical-Backscatter/PH/N/Irradiance/O2) BGC floats every 6°X6°.
+
 This result in a target of 912 floats in the design. This is slightly different from the 1000 floats often used as communication target.
+
 Currently (ToW 2024) OneArgo BGC is refered as Argo BGC in the OceanOPS KPI system.
 
 ### OneArgo Deep design and target
 Design: In the region below 2000m, every 5°X5°, a deep float should operate.
-This result in a target of 1069 deep floats.
-Currently (ToW 2024) OneArgo Deep is refered as Argo BGC in the OceanOPS KPI system.
+
+This result in a target of 1069 deep floats. This target is slightly different from the 1200 deep floats often used as communication target.
+
+Currently (ToW 2024) OneArgo Deep is refered as Argo Deep in the OceanOPS KPI system.
 
 ### OneArgo Core design and target
 OneArgo Core design is the combination of the two design **`Argo Global`** and the **`Argo 2020`**.
+
 This result in a target of **`3756 floats (Argo Global design) + (922+636)/2 (Argo 2020) = 4535 floats`** measuring T and S.
+
 Note that this number is slightly different from the communication target of 4700 floats.
+
 Note that the target for the Argo Core network in the OneArgo design is *2554 floats*
+Currently (ToW 2024) there is no reference of OneArgo Core target in the OceanOPS KPI system. 
+
+## Evolution in the KPI system
+For each implementation KPI, the design should be identify into brackets, like `Activity (2020)`. We should be able to select the design (Argo Global, Argo 2020, OneArgo Deep, OneArgo BGC, OneArgo Core, OneArgo Global) 
+The target OneArgo Core, OneArgo Deep and OneArgo BGC should be created.
+The target of OneArgo Global should be created.
+The Argo Deep design should become OneArgo Deep, no impact on the target.
+The Argo BGC design should become OneArgo BGC, no impact on the target.
+The target for OneArgo core should be set to XXXX floats.
+
+The OneArgo Global target should be set to 

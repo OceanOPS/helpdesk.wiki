@@ -1,6 +1,6 @@
 In this section we detail the definitions of the different Argo networks
 
-# Argo global
+# Global Argo
 All floats are part the Argo Global Networks (including Argo Equivalent) appart from the Non Argo floats.
 # Argo Core
 The network Argo Core exclude floats tagged under Argo BGC, Argo Deep, Argo coastal, Argo Equivalent and Non Argo.

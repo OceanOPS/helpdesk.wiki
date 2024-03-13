@@ -53,14 +53,14 @@ OneArgo design is the combination of the (2de) `Argo design` and the `Argo 2020 
 ### OneArgo BGC design and target.
 Design: A full (i.e. T/S/Chla/Optical-Backscatter/PH/N/Irradiance/O2) BGC floats every 6°X6°.
 
-This result in a target of 912 floats. This is slightly different from the 1000 floats often used as communication target.
+This result in a target of **912 BGC floats**. This is slightly different from the 1000 floats often used as communication target.
 
 Currently (ToW 2024) OneArgo BGC is refered as Argo BGC in the OceanOPS KPI system.
 
 ### OneArgo Deep design and target
 Design: In the region below 2000m, every 5°X5°, a deep float should operate.
 
-This result in a target of 1069 deep floats. This target is slightly different from the 1200 deep floats often used as communication target.
+This result in a target of **1069 Deep floats**. This target is slightly different from the 1200 deep floats often used as communication target.
 
 Currently (ToW 2024) OneArgo Deep is refered as Argo Deep in the OceanOPS KPI system.
 

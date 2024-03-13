@@ -25,7 +25,7 @@ This result in a target of **3085 operational core floats** drifting permanently
 This target is not visible anymore in the list ok KPI.
 
 ### The 2de Argo design.
-The program extended to the polar oceans and the marginal seas with the same time and space constrains, plus the consideration of minimum ice extension and usage (i.e. regular deployment in specific area like polynies).
+The program extended to the polar oceans with the same time and space constrains and the marginal seas with a double float density, plus the consideration of minimum ice extension and usage (i.e. regular deployment in specific area like polynies).
 This extension added:
 * Southern Ocean: 376 floats
 * Arctic Ocean: 69 floats

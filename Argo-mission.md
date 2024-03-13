@@ -77,14 +77,9 @@ Currently (ToW 2024) there is no reference of OneArgo Core target in the OceanOP
 ## Evolution in the KPI system
 For each implementation KPI, the design should be identify into brackets, like `Activity (2020)`. We should be able to select the design (Argo, Argo 2020, OneArgo Deep, OneArgo BGC, OneArgo Core, OneArgo).
 
-The targets related to the implementation of OneArgo Core, OneArgo Deep and OneArgo BGC should be created.
-
-The target of OneArgo should be created.
-
-The Argo Deep design should become OneArgo Deep, no impact on the activity target.
-
-The Argo BGC design should become OneArgo BGC, no impact on the activity target.
-
-The activity target for OneArgo core should be set to 2554 floats.
-
-The activity target for OneArgo should be set to 4535 floats.
+* The targets related to the implementation of OneArgo Core, OneArgo Deep and OneArgo BGC should be created.
+* The target of OneArgo should be created.
+* The Argo Deep design should become OneArgo Deep, no impact on the activity target.
+* The Argo BGC design should become OneArgo BGC, no impact on the activity target.
+* The activity target for OneArgo core should be set to 2554 floats.
+* The activity target for OneArgo should be set to 4535 floats.

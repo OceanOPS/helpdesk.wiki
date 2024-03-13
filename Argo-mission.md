@@ -15,7 +15,7 @@ This page aim to define the different elements participating to the monitoring o
 
 ## Former design and targets
 ### The initial Argo design
-Design: Temperature and salinity profiles over the 2km of the ice free global ocean spacing of 3000km on a 10 days interval.
+Design: Temperature and salinity profiles over the 2km of the ice free global ocean spacing of 300km on a 10 days interval.
 
 This result in a target of **3085 operational core floats** drifting permanently over the ocean. Note that the target of 3000 floats was an communication objectives (not the real implementation objectif).
 * Atlantic: 793 floats

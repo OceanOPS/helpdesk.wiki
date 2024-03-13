@@ -24,7 +24,7 @@ This result in a target of **3085 operational core floats** drifting permanently
 
 This target is not visible anymore in the list ok KPI.
 
-### The 2de Argo design - Argo Global.
+### The 2de Argo design.
 The program extended to the polar oceans and the marginal seas with the same time and space constrains, plus the consideration of minimum ice extension and usage (i.e. regular deployment in specific area like polynies).
 This extension added:
 * Southern Ocean: 376 floats
@@ -32,6 +32,7 @@ This extension added:
 * Marginal Seas: 226 floats
 
 Leading to a target of **3756 core floats**.
+In the KPI section (ToW 2024), the 2de Argo design is the default desing (when not refering to **`2020`** or specific mission).
 
 ### The Argo 2020 design
 The program extended it implementation objectif toward a double float density in the Western Boundary Currents (WBC) and in the tropical regions.
@@ -43,16 +44,16 @@ Leading to a target of **922 core floats in the WBC** and **636 core floats in t
 This is currently identify by **`(2020)`** in the implementation section of the KPI.
 
 ### Note on the Argo Global Network
-Argo Global is a design (see above) and also a network that include all floats (Core, BGC, Deep, Argo Eq.).
+Argo Global is a network that include all floats (Core, BGC, Deep, Argo Eq.).
 Note that Argo Core is a network that consider only core floats.
 
 ## OneArgo design and targets
-OneArgo design is the combination of the two design `Argo Global` and `Argo 2020` (see above) and the design of the new missions of Argo (deep and BGC).
+OneArgo design is the combination of the (2de) `Argo design` and the `Argo 2020 design` (see above) overlaped by the design of the new missions of Argo (Deep and BGC).
 
 ### OneArgo BGC design and target.
 Design: A full (i.e. T/S/Chla/Optical-Backscatter/PH/N/Irradiance/O2) BGC floats every 6°X6°.
 
-This result in a target of 912 floats in the design. This is slightly different from the 1000 floats often used as communication target.
+This result in a target of 912 floats. This is slightly different from the 1000 floats often used as communication target.
 
 Currently (ToW 2024) OneArgo BGC is refered as Argo BGC in the OceanOPS KPI system.
 
@@ -64,9 +65,9 @@ This result in a target of 1069 deep floats. This target is slightly different f
 Currently (ToW 2024) OneArgo Deep is refered as Argo Deep in the OceanOPS KPI system.
 
 ### OneArgo Core design and target
-OneArgo Core design is the combination of the two design **`Argo Global`** and the **`Argo 2020`**.
+OneArgo Core design is the combination of the (2de ) **`Argo desing`** and the **`Argo 2020 design`**.
 
-This result in a target of **`3756 floats (Argo Global design) + (922+636)/2 (Argo 2020) = 4535 floats`** measuring T and S.
+This result in a target of **`3756 floats (Argo) + (922+636)/2 (Argo 2020) = 4535 floats`** measuring T and S.
 
 Note that this number is slightly different from the communication target of 4700 floats.
 
@@ -74,11 +75,16 @@ Note that the target for the Argo Core network in the OneArgo design is *2554 fl
 Currently (ToW 2024) there is no reference of OneArgo Core target in the OceanOPS KPI system. 
 
 ## Evolution in the KPI system
-For each implementation KPI, the design should be identify into brackets, like `Activity (2020)`. We should be able to select the design (Argo Global, Argo 2020, OneArgo Deep, OneArgo BGC, OneArgo Core, OneArgo Global) 
-The target OneArgo Core, OneArgo Deep and OneArgo BGC should be created.
-The target of OneArgo Global should be created.
-The Argo Deep design should become OneArgo Deep, no impact on the target.
-The Argo BGC design should become OneArgo BGC, no impact on the target.
-The target for OneArgo core should be set to XXXX floats.
+For each implementation KPI, the design should be identify into brackets, like `Activity (2020)`. We should be able to select the design (Argo, Argo 2020, OneArgo Deep, OneArgo BGC, OneArgo Core, OneArgo).
 
-The OneArgo Global target should be set to 
+The targets related to the implementation of OneArgo Core, OneArgo Deep and OneArgo BGC should be created.
+
+The target of OneArgo should be created.
+
+The Argo Deep design should become OneArgo Deep, no impact on the activity target.
+
+The Argo BGC design should become OneArgo BGC, no impact on the activity target.
+
+The activity target for OneArgo core should be set to 2554 floats.
+
+The activity target for OneArgo should be set to 4535 floats.

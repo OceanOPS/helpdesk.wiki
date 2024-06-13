@@ -12,7 +12,7 @@ The sequences for profiling instrument are:
 TESAC format is the "level 1" format to be able to push data on GTS. TESAC is reducing the number of metadata going along with the data set. 
 BUFR is the "level 2" format to be able to submit data on GTS and WIS2.0. There is one BUFR format by platform type. BUFR format will be the only format allowed on WIS2.0.
 
-## Network detailed.
+## Network details.
 ### Argo
 ### OceanGliders
 ### AniBOS

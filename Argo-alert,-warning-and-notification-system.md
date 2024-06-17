@@ -7,7 +7,7 @@ To that end, Argo National Focal Points (NFPs) were designated by IOC Member Sta
 Sometimes, the change in Argo NFP are not notified to OceanOPS and the list can not be up to date. The reference document of GOOS national focal points is available here: https://goosocean.org/document-list/182 .
 
 ### Notification details
-All Argo NFP receive a notification of any Argo deployment when float is notified at OceanOPS through the mailing list argo-notif@ocean-ops.org.
+All Argo NFP receive a notification of any Argo deployment when float is notified at OceanOPS through the mailing list argo-notif@groups.wmo.int .
 
 ## EEZ notification
 ### The IOC Resolution

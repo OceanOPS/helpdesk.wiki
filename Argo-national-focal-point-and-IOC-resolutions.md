@@ -19,7 +19,7 @@ Resolution EC-XLI.4 (IOC, 2008) offered then the possibility to coastal states, 
 * Tunisia, 
 * Turkey.
 
-Some countries agree to open their EEZ to Argo deployment, without requesting MSR (list to be confirmed): 
+Some countries agree to open their EEZ to Argo deployment, without requesting MSR (list to be confirmed, and official document to be retreived): 
 * USA
 * UK
 * Canada

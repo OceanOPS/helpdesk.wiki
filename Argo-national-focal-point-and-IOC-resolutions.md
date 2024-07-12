@@ -6,7 +6,7 @@ To that end, Argo National Focal Points (NFPs) were designated by IOC Member Sta
 Practically, each float deployment plan is registered at OceanOPS, with core metadata and a unique WMO identifier, ideally in advance of the deployment, and an electronic notification is automatically issued to all Argo National Focal Points. The notification email includes a map, float key metadata, and links to track it in real-time and access its data (see notification email in the annex 1). Updates can be generated if reality at sea was different from the initial plan which is often the case, and a new email is generated. OceanOPS verifies routinely that floats notified are effectively delivering data in real-time and delayed mode as specified in Argo rules. The Argo Steering Team reserves itself the right to refuse a float in the Argo framework for which the notification was made far too late after the deployment date.
 
 Resolution EC-XLI.4 (IOC, 2008) offered then the possibility to coastal states, through official request to IOC/UNESCO secretariat, to be formally and bilaterally notified of float drift into its EEZs by implementers. The following Member States have made such a request: 
-Arg* entina, 
+* Argentina, 
 * Brazil, 
 * Chile, 
 * China, 

@@ -19,6 +19,13 @@ Resolution EC-XLI.4 (IOC, 2008) offered then the possibility to coastal states, 
 * Tunisia, 
 * Turkey.
 
+Some countries agree to open their EEZ to Argo deployment, without requesting MSR (list to be confirmed): 
+* USA
+* UK
+* Canada
+* Mozambique
+* Some Pacific Island part of SOPAC
+
 # Where to find the information
 * Argo National Focal point are shared and manage by IOC and OceanOPS.
 * Argo NFP list is available on OceanOPS at: http://www.ocean-ops.org/board?t=Argo&groupid=22.

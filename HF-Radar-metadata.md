@@ -12,7 +12,7 @@ Before the update of the HF Radar network, some records were already existing in
 * Step 3: identify the API records matching with historical records => update of the metadata record
 * Step 4: registration of new records 
 
-## How to select the records registered from the API
+## How to select HF Radar records
 * Network = "Global High Frequency Radar": records from the API 
 * Network = "HF Radars": Historical records + "Global High Frequency Radar" records
 * Network = "HF Radars" + exclude network = "Global High Frequency Radar" => only historical records

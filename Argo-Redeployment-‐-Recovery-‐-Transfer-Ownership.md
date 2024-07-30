@@ -1,0 +1,15 @@
+This section describe the procedure for float redeployment, float Recovery, float Transfer Ownership.
+
+# Recovery
+# Redeployment
+# Transfer Ownership
+## Close the ptf
+* The float to be transfered is closed with a closing date compatible with the transfer date
+* The ending cause should be set as transfer ownership
+* The recovery comment should be completed
+## open new ptf
+* The meta file are reloaded
+* ref is modified with WMO_001
+* Parent ref is filled with previous ref
+* program is modified
+* Deployment date is set to transfer ownership date AND modify in the data base directly with the 'real' deployment date.

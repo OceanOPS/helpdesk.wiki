@@ -12,4 +12,6 @@ This section describe the procedure for float redeployment, float Recovery, floa
 * ref is modified with WMO_001
 * Parent ref is filled with previous ref
 * program is modified
-* Deployment date is set to transfer ownership date AND modify in the data base directly with the 'real' deployment date.
+* Deployment date is set to transfer ownership date
+* Deployment location is set to first surfacing after transfer ownership
+

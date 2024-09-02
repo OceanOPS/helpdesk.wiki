@@ -3,18 +3,18 @@ The information about the end-of-life of a float is stored here:
 1. Ending  cause ([Reference table](https://www.ocean-ops.org/api/help/?param=endingcause))
 2. Retrieval comments (free text)
 
-## In case of single ending cause 
+## In case of a single ending cause 
 1. Ending cause = single ending cause of the float 
 2. Retrieval comments = comments
 
 Example: 
 Information sent to OceanOPS: 
-ending_cause = sensor_ctd"
+ending_cause = "sensor_ctd"
 ending_cause_comment = "CTD issues"
 
 How the information is stored in OceanOPS: 
 1. Ending cause = Defect of the primary CTD sensor (argo_ref = sensor_ctd)
-2. Retrieval comments = 
+2. Retrieval comments = "CTD issues"
 
 ## In case of multiple ending causes 
 1. Ending cause = primary ending cause of the float

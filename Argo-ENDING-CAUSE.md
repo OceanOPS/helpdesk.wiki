@@ -4,8 +4,8 @@ The information about the end-of-life of a float is stored here:
 2. Retrieval comments (free text)
 
 ## In case of a single ending cause 
-**1. Ending cause = single ending cause of the float**
-**2. Retrieval comments = comments**
+1. Ending cause = single ending cause of the float
+2. Retrieval comments = comments
 
 Example: 
 Information sent to OceanOPS: 

@@ -14,6 +14,20 @@ BUFR is the "level 2" format to be able to submit data on GTS and WIS2.0. There 
 
 ## Network details.
 ### Argo
+#### Core
+#### BGC
+BGC BUFR sequences that have now been approved for operational use include the following parameters:
+* dissolved oxygen
+* chlorophyll-A
+* nitrate
+* sea water pH
+* BBP700 (particle backscattering at 700 nm)
+
+![image](https://github.com/user-attachments/assets/90e9dd3c-6453-4738-a6d7-a07dd02e44a6)
+(See p78 of the WMO Manual on codes)
+
+Due to the large uncertainties in unadjusted BGC parameter data, we have agreed that only adjusted BGC parameter data ('A' mode) should be sent to the GTS (no 'R' mode BGC data should be sent to the GTS). 
+
 ### OceanGliders
 ### AniBOS
 > NOAA/NWS/NDBC is using the new BUFR template for GTS data.   UK Met is still using TESAC format, as of June 2024.

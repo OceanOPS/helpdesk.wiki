@@ -30,7 +30,7 @@ How the information is stored in OceanOPS:
 2. Retrieval comments = "Multiple_ending_cause: ballast, telemetry, APEX air bladder issue: loss of air inside the float's hull. The loss of air would impact the ability for the float to fill the air bladder when at the surface and possibly reduce the efficiency of the file telemetry"
 
 
-Note: When a retrieval comment is already existing in the OceanOPS database, we concatenate all the available information. 
+## Note: When a retrieval comment is already existing in the OceanOPS database, we concatenate all the available information. 
 
 Example: 
 1. Ending cause = Battery exhausted (argo_ref = battery_end_of)

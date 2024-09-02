@@ -30,9 +30,12 @@ How the information is stored in OceanOPS:
 2. Retrieval comments = "Multiple_ending_cause: ballast, telemetry, APEX air bladder issue: loss of air inside the float's hull. The loss of air would impact the ability for the float to fill the air bladder when at the surface and possibly reduce the efficiency of the file telemetry"
 
 
-## Note: When a retrieval comment is already existing in the OceanOPS database, we concatenate all the available information. 
+## When a retrieval comment is already existing in the OceanOPS database
+When a retriavel comment is already existing in the OceanOPS database, we concatenate all the available information. 
 
-Example: 
+Example: <br> 
+Before the update, the retrieval comment was ""A sailing boat has found an Argo buoy drifting in the sea and have left in the nautical club of Ciudadela in Menorca, Balearic islands". <br>
+After the update: 
 1. Ending cause = Battery exhausted (argo_ref = battery_end_of)
 2. Retrieval comments = "A sailing boat has found an Argo buoy drifting in the sea and have left in the nautical club of Ciudadela in Menorca, Balearic islands
 Multiple_ending_cause: battery_end_of,stuck_on_surface,recovered_unintentionnally"

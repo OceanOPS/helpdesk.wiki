@@ -31,7 +31,7 @@ How the information is stored in OceanOPS:
 
 
 ## When a retrieval comment is already existing in the OceanOPS database
-When a retriavel comment is already existing in the OceanOPS database, we concatenate all the available information. 
+When a retrieval comment is already existing in the OceanOPS database, we concatenate all the available information. 
 
 Example: <br> 
 Before the update, the retrieval comment was ""A sailing boat has found an Argo buoy drifting in the sea and have left in the nautical club of Ciudadela in Menorca, Balearic islands". <br><br>

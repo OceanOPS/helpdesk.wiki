@@ -8,7 +8,7 @@ The information about the end-of-life of a float is stored here:
 2. Retrieval comments = comments
 
 Example: 
-Information sent to OceanOPS: 
+Information sent to OceanOPS: <br>
 ending_cause = "sensor_ctd"
 ending_cause_comment = "CTD issues"
 

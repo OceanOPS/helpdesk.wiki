@@ -20,10 +20,10 @@ How the information is stored in OceanOPS:
 1. Ending cause = primary ending cause of the float
 2. Retrieval comments = "Multiple_ending_cause: ending_cause1, ending_cause2, ending_cause3, ..., comments"
 
-Example: 
-Information sent to OceanOPS: 
-ending_cause = "ballast, telemetry"
-ending_cause_comment = "APEX air bladder issue: loss of air inside the float's hull. The loss of air would impact the ability for the float to fill the air bladder when at the surface and possibly reduce the efficiency of the file telemetry"
+Example: <br>
+Information sent to OceanOPS: <br>
+ending_cause = "ballast, telemetry" <br> 
+ending_cause_comment = "APEX air bladder issue: loss of air inside the float's hull. The loss of air would impact the ability for the float to fill the air bladder when at the surface and possibly reduce the efficiency of the file telemetry" <br>
 
 How the information is stored in OceanOPS: 
 1. Ending cause = Ballast issues (argo_ref = ballast)

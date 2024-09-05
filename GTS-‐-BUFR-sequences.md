@@ -14,7 +14,7 @@ BUFR is the "level 2" format to be able to submit data on GTS and WIS2.0. There 
 
 ## Network details.
 ### Argo
-See here to know how OceanOPS monitor the Argo on the GTS.
+See [here](https://github.com/OceanOPS/helpdesk/wiki/Argo-GTS-Monitoring#how-do-we-monitor-argo-on-the-gts) to know how OceanOPS monitor the Argo on the GTS.
 
 #### Core
 #### BGC

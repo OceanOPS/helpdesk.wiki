@@ -14,6 +14,8 @@ BUFR is the "level 2" format to be able to submit data on GTS and WIS2.0. There 
 
 ## Network details.
 ### Argo
+See here to know how OceanOPS monitor the Argo on the GTS.
+
 #### Core
 #### BGC
 BGC BUFR sequences that have now been approved for operational use include the following parameters:

@@ -10,8 +10,8 @@ Details of the different procedure to allocate WIGOS ID
 ## redeployment
 # DBCP
 ## DB
-## first deployment
-## redeployment
+### first deployment
+### redeployment
 ## MB
 ### first deployment
 ### redeployment

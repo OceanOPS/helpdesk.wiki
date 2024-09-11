@@ -10,6 +10,7 @@ So first deployment when declared after using the "request id tool" have a WIGOS
 ### using the upload tool (json)
 In this case at the moment, no WIGOS ID is allocated to the ptf (glider mission) when registered with the json upload tool.
 ### using the upload tool (csv) 
+In this case at the moment, no WIGOS ID is allocated to the ptf (glider mission) when registered with the csv upload tool.
 ### using the redeployment button
 ### using the wizzard
 ### using the standard form

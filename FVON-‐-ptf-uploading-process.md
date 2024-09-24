@@ -7,6 +7,6 @@ This request should come with the minimum set of metadata we need:
 Once we got this set of information, the ship must be created by the TC (or program manager). 
 In the setting section "Hide metadata" option is the standard, and "validated" should be selected if checking on Marine Traffic and Vessel finder has been done.
 
-Then the platform can be registered through csv upload (the only one option tested so far).
+Then the platform can be registered through csv upload (the only one option tested so far). All fishing vessel platform must be tagged FVON.
 
 

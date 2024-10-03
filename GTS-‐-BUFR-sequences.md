@@ -3,7 +3,7 @@ To push data on the GTS or WIS2.0 networks data assembly center and/or meteorolg
 The definition of the BUFR format are available in the [wmo manual of code](https://library.wmo.int/records/item/35625-manual-on-codes-volume-i-2-international-codes#.X18yfpMza3I).
 
 ## Sequence for profiling instruments
-The sequences for profiling instrument are in table D:
+The sequences for profiling instrument are in table D of the wmo manual of code:
 * Argo BUFR sequence: 3.15.003
 * OceanGliders BUFR sequence: 3.15.012
 * AniBOS BUFR sequence: 3.15.023

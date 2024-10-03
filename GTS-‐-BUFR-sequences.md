@@ -3,11 +3,12 @@ To push data on the GTS or WIS2.0 networks data assembly center and/or meteorolg
 The definition of the BUFR format are available in the [wmo manual of code](https://library.wmo.int/records/item/35625-manual-on-codes-volume-i-2-international-codes#.X18yfpMza3I).
 
 ## Sequence for profiling instruments
-The sequences for profiling instrument are:
+The sequences for profiling instrument are in table D:
 * Argo BUFR sequence: 3.15.003
 * OceanGliders BUFR sequence: 3.15.012
 * AniBOS BUFR sequence: 3.15.023
 * FVON BUFR sequence: **to be completed**
+* Surface vehicles BUFR sequence: 3.15.011
 
 TESAC format is the "level 1" format to be able to push data on GTS. TESAC is reducing the number of metadata going along with the data set. 
 BUFR is the "level 2" format to be able to submit data on GTS and WIS2.0. There is one BUFR format by platform type. BUFR format will be the only format allowed on WIS2.0.

@@ -21,7 +21,9 @@ All index files files are available at: https://data-argo.ifremer.fr/etc/argo-in
 Profile files produce by each DAC can be found here: https://data-argo.ifremer.fr/dac/
 * R* files are Core Real Time files
 * D* files are Core delayed time files
-* BR* files are Bio profile files real time. Including all intermediate parameters.
-* BD* files are Bio profile files in delayed time. Including all intermediate parameters.
+* BR* files are Bio profile files real time. Including all intermediate parameters. Note the in B* files, there is one pressure by BGC variable.
+* BD* files are Bio profile files in delayed time. Including all intermediate parameters. Note the in B* files, there is one pressure by BGC variable.
+* SR* files are Argo Synthetic profile files in Real Time. Synthetic profiles only have one pressure vector for all Core and BGC parameters. The parameters are copied or interpolated at the right pressure.
+* SD* files are Argo Synthetic profile files in Real Time. Synthetic profiles only have one pressure vector for all Core and BGC parameters. The parameters are copied or interpolated at the right pressure.
 
 OceanOPS does not use the data file. OceanOPS only use the index file pointing to the data files.

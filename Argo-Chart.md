@@ -8,8 +8,8 @@ This page describes the statistics display in the section Argo > Chart > Data Fl
 ## [survival rate 2](https://github.com/OceanOPS/helpdesk/wiki/survival_rate_2)
 
 # Sensor Activity
-SQL procedure
-The OBS_INFO.update_sensor_cycle_activity procedure runs daily to insert to rows to the oceanops.SENSOR_CYCLE table.
+**SQL procedure** <br><br>
+The OBS_INFO.update_sensor_cycle_activity procedure runs daily to insert new rows to the oceanops.SENSOR_CYCLE table.
 1. Selection of the records from the OBS_ARGO_GDAC and OBS_ARGO_GDAC_VARIABLE tables: 
 * where cycle <= 150 (OBS_ARGO_GDAC.cycle_nb) 
 * and obs_data_status_id is not null (OBS_ARGO_GDAC_VARIABLE)

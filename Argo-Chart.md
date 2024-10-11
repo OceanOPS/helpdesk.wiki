@@ -12,7 +12,7 @@ This page describes the statistics display in the section Argo > Chart > Data Fl
 The OBS_INFO.update_sensor_cycle_activity procedure runs daily to insert new rows to the oceanops.SENSOR_CYCLE table.
 1. Selection of the records from the OBS_ARGO_GDAC and OBS_ARGO_GDAC_VARIABLE tables: 
 * where cycle <= 150 (OBS_ARGO_GDAC.cycle_nb) 
-* and obs_data_status_id is not null (OBS_ARGO_GDAC_VARIABLE)
+* and obs_data_status_id is not null (OBS_ARGO_GDAC_VARIABLE.obs_data_status_id)
 * and obs update_date is recent (in the last 5 days) (OBS_ARGO_GDAC.update_date)
 
 Fields resulting from this selection: 

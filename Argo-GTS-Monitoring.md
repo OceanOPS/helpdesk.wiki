@@ -1,6 +1,6 @@
 # How do we monitor Argo on the GTS ?
 
-Historically, we upload files delivered by météo france (daily and monthly), supposed to capture Argo on the GTS. This procedure is still operational, but we have loose contact with Météo France on this regard (at the time of writting - 20241017).
+Historically, we upload files delivered by météo france (daily and monthly), supposed to capture Argo on the GTS. This procedure is still operational, but we have loose contact with Météo France on this regard (at the time of writting - 20241017) and we are not sure the Météo-France extraction of the GTS cover all the following headers and bulletin.
 
 Argo use the BUFR sequence 3.15.003 to publish on the GTS.
 

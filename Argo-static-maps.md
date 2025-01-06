@@ -1,4 +1,28 @@
 # Monthly maps
 ## Argo cycle times (declared in metadata file)
-This map is computed based on the declared information in the meta.nc file of the float when registered at OceanOPS.
-Since IRIDIUM communication allowing the re-configuration of the float during its mission, this map is likely to mislead the reader. For instance, many operator configure short first cycles to check the good functionning of the float and report this configuration in the meta file that is registered at OceanOPS. The change of configuration during the mission are not taken into account by this map.
+This map is based on the information declared in the float's meta.nc file when it is registered with OceanOPS.
+Since IRIDIUM communication allows reconfiguration of the float during its mission, this map may mislead the reader. For example, many operators configure short initial cycles to verify the float's functionality and report this configuration in the meta file registered with OceanOPS. Changes in configuration during the mission are not reflected in this map.
+
+## Argo density (Core, Deep, BGC)
+Argo density represents the number of active floats for a particular mission (excluding floats on the grey list) within each cell of the mission's design grid:
+* Argo BGC: Density is computed separately for each variable.
+* Argo Core: Density includes all active Argo floats.
+* Argo Deep: Density includes all active Deep Argo floats.
+
+## Deep Argo density / Age 
+This map calculates the density of active floats (excluding those on the grey list) in each cell of the mission's design grid while considering the age of the floats to highlight regions in need.
+For Deep Argo, the following weights are applied to each float based on its age, reflecting the probability of its survival in the following year:
+
+* AGE < 1 year (365 days): Weight = 1−0.18
+* 1 year ≤ AGE < 2 years: Weight = 1−0.10
+* 2 years ≤ AGE < 3 years: Weight = 1−0.15
+* 3 years ≤ AGE < 4 years: Weight = 1−0.25
+* 4 years ≤ AGE < 5 years: Weight = 1−0.11
+* 5 years ≤ AGE < 6 years: Weight = 1−0.12
+These weights are derived from the survival rates (_survival rate 2_)of Deep Argo floats deployed between January 1, 2018, and December 31, 2024.
+
+## Argo density / plan (Core, Deep, BGC)
+This map include the age and the deployment plans in the density computation. 
+Weight for plans are equal to 1.
+
+

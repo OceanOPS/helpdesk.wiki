@@ -37,9 +37,9 @@ We use Argo BioGeoChemical as a reference to consider all BGC floats. This may h
 For Argo BioGeoChemical, the following weights are applied to each float based on its age, reflecting the probability of its survival in the following year:
 * AGE < 1 year (365 days): weight = 1-0.14
 * 1 year ≤ AGE < 2 years: Weight = 1-0.15
-* 2 year ≤ AGE < 3 years: Weight = 1-0.23
-* 3 year ≤ AGE < 4 years: Weight = 1-0.24
-* 4 year ≤ AGE < 5 years: Weight = 1-0.17
-* 5 year ≤ AGE < 6 years: Weight = 1-0.06
-* 6 year ≤ AGE < 7 years: Weight = 1-0.10
+* 2 years ≤ AGE < 3 years: Weight = 1-0.23
+* 3 years ≤ AGE < 4 years: Weight = 1-0.24
+* 4 years ≤ AGE < 5 years: Weight = 1-0.17
+* 5 years ≤ AGE < 6 years: Weight = 1-0.06
+* 6 years ≤ AGE < 7 years: Weight = 1-0.10
 ELSE 0

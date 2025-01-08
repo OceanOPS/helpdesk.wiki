@@ -11,7 +11,7 @@ Argo density represents the number of active floats for a particular mission (ex
 
 ## Deep Argo density / Age 
 This map calculates the density of active floats (excluding those on the grey list) in each cell of the mission's design grid while considering the age of the floats to highlight regions in need.
-For Deep Argo, the following weights are applied to each float based on its age, reflecting the probability of its survival in the following year:
+For Deep Argo, the following weights are applied to each float based on its age, reflecting the probability of its survival in the following year (Survival rate 2 - selection on Deep Argo deployed between 01.01.2018 and 31.12.2024):
 
 * AGE < 1 year (365 days): Weight = 1−0.18
 * 1 year ≤ AGE < 2 years: Weight = 1−0.10
@@ -29,3 +29,17 @@ Weight for plans are equal to 1.
 
 ## Deep Argo Coverage : 
 Only Argo profile quality control flags for TEMP equal to A or B are counted to compute the deep coverage map.
+
+## Argo BGC density/plan
+
+This map calculates the density of active Argo BioGeoChemical floats (excluding those on the grey list) in each cell of the mission's design grid while considering the age of the floats. THis map aim at highlighting regions in need of deployments.
+We use Argo BioGeoChemical as a reference to consider all BGC floats. This may have the consequence to underestimate the risk of surviving an extra year.
+For Argo BioGeoChemical, the following weights are applied to each float based on its age, reflecting the probability of its survival in the following year:
+* AGE < 1 year (365 days): weight = 1-0.14
+* 1 year ≤ AGE < 2 years: Weight = 1-0.15
+* 2 year ≤ AGE < 3 years: Weight = 1-0.23
+* 3 year ≤ AGE < 4 years: Weight = 1-0.24
+* 4 year ≤ AGE < 5 years: Weight = 1-0.17
+* 5 year ≤ AGE < 6 years: Weight = 1-0.06
+* 6 year ≤ AGE < 7 years: Weight = 1-0.10
+ELSE 0

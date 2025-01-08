@@ -22,7 +22,11 @@ Note that the initial deployment date needed to request a WMOID is used to remov
 ## gis editor
 
 # Upload deployment plan
-There are several ways to upload deployment plan in the OceanOPS system.
+
+# Deployment plan management 
+
+## Platform Reference management
+There are several ways to upload deployment plan in the OceanOPS system that impact the reference management of the pklatform differently.
 
 * When deployment plans are created through the request id, they are created with a WMO ID.
 * When deployment plans are uploaded through csv file, without WMO ID, the ref is TMP*
@@ -30,14 +34,13 @@ There are several ways to upload deployment plan in the OceanOPS system.
 * When deployment plans are uploaded through the float editor/wizzard: TO BE COMPLETED
 * When deployment plans are uploaded through the gis editor: TO BE COMPLETED
 
-# Deployment plan management (**to be implemented**)
-## When do we delete a plan?
+## When do we delete a plan? (**to be implemented**)
 * 4 month after the planned deployment date for a plan with a TMP* reference.
 * 1 year after the deployment date for the plan with WMO ID reference.
 
-## How do we notify the program 
-Deployment plan notifications are send the 1st of each month to program manager and data manager. 
-Deployment plan notification concern only the deployment plans older than 2 month.
+## How do we notify the program? (**to be implemented**)
+* Deployment plan notifications are send the 1st of each month to program manager and data manager. 
+* Deployment plan notification concern only the deployment plans older than 2 month.
 
 The message send contains: 
 * a request to update or deleate the plan, 

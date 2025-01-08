@@ -25,4 +25,5 @@ These weights are derived from the survival rates (_survival rate 2_)of Deep Arg
 This map include the age and the deployment plans in the density computation. 
 Weight for plans are equal to 1.
 
-
+## Deep Argo Coverage : 
+Only Argo profile quality control flags for TEMP equal to A or B are counted to compute the deep coverage map.

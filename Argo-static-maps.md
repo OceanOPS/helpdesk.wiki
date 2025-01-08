@@ -20,6 +20,7 @@ For Deep Argo, the following weights are applied to each float based on its age,
 * 4 years ≤ AGE < 5 years: Weight = 1−0.11
 * 5 years ≤ AGE < 6 years: Weight = 1−0.12
 * 6 years ≤ AGE < 7 years: Weight = 1−0.15
+
 These weights are derived from the survival rates (_survival rate 2_) of Deep Argo floats deployed between January 1, 2018, and December 31, 2024.
 
 ## Argo density / plan (Core, Deep, BGC)

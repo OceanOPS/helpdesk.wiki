@@ -17,7 +17,12 @@ Note that the initial deployment date needed to request a WMOID is used to remov
 * This procedure make sens for program or aggregation of program managing many floats and re-planning deployment very frequently (e.g. GO-BGC).
 * This is not the standard procedure. This procedure request the support of OceanOPS.
 
+## float editor/wizzard
+
+## gis editor
+
 # Upload deployment plan
+There are several ways to upload deployment plan in the OceanOPS system.
 
 * When deployment plans are created through the request id, they are created with a WMO ID.
 * When deployment plans are uploaded through csv file, without WMO ID, the ref is TMP*
@@ -26,16 +31,17 @@ Note that the initial deployment date needed to request a WMOID is used to remov
 * When deployment plans are uploaded through the gis editor: TO BE COMPLETED
 
 # Deployment plan management (**to be implemented**)
-## When do we delete a plan 
+## When do we delete a plan?
 * 4 month after the planned deployment date for a plan with a TMP* reference.
 * 1 year after the deployment date for the plan with WMO ID reference.
 
 ## How do we notify the program 
-Deployment plan notifications are send the 1st of the month if the deployment plan is older than 2 month.
+Deployment plan notifications are send the 1st of each month to program manager and data manager. 
+Deployment plan notification concern only the deployment plans older than 2 month.
 
-### Every month from 2 months after the planned deployment plan date.
-A message is send to program manager and data manager to update or deleate the plan, noting that if it is a TMP reference, the deployment plan will be remove after 4 months. If it is a WMO ID plan, it will be remove after a year.
-The message inform the program manager and the data manager of the deployment plan removal date.
-
+The message send contains: 
+* a request to update or deleate the plan, 
+* a reminder about the deployment plan removal date, including the different treatment between ref type TMP* and WMOID
+* a link to the float editor of each platform.
 
 

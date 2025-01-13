@@ -2,9 +2,9 @@
 
 This page list the different target of the OneArgo program.
 
-OneArgo target: 4700 floats - 1 float every 300km
-Deep Argo target: 1256 deep floats - 1 float in 5°x5° degree
-BGC Argo target: 1000 6 sensors floats - 1 float in 6°X6° degree
+* OneArgo target: 4700 floats - 1 float every 300km
+* Deep Argo target: 1256 deep floats - 1 float in 5°x5° degree
+* BGC Argo target: 1000 6 sensors floats - 1 float in 6°X6° degree
 
 ## Implementation targets by Bassin
 ### Atlantic Ocean (from 60°N to 60°S and from 60°W to 30°E (marginal seas excluded)

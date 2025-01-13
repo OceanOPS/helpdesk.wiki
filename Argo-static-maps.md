@@ -42,4 +42,19 @@ For Argo BioGeoChemical, the following weights are applied to each float based o
 * 4 years ≤ AGE < 5 years: Weight = 1-0.17
 * 5 years ≤ AGE < 6 years: Weight = 1-0.06
 * 6 years ≤ AGE < 7 years: Weight = 1-0.10
+
 ELSE 0
+
+## [Argo National contribution](https://www.ocean-ops.org/share/Argo/Maps/ship_country_latest_loc_ope.png) 
+Count all operational floats, no removal of grey listed float, no overlap with the design.
+## [Argo National contribution small](https://www.ocean-ops.org/share/Argo/Maps/countries_s.png)
+Count all operational floats, no removal of grey listed float, no overlap with the design.
+## [Argo platform models](https://www.ocean-ops.org/share/Argo/Maps/models.png)
+Count all operational floats, no removal of grey listed float, no overlap with the design.
+## [Argo Simple](https://www.ocean-ops.org/share/Argo/Maps/simple.png)
+Count all operational floats, no removal of grey listed float, no overlap with the design.
+## [Argo Simple - Black & White](https://www.ocean-ops.org/share/Argo/Maps/simple_bw.png)
+Count all operational floats, no removal of grey listed float, no overlap with the design.
+## [Argo Network](https://www.ocean-ops.org/share/Argo/Maps/networks.png)
+Count all operational floats, no removal of grey listed float, no overlap with the design.
+

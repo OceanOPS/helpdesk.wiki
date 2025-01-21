@@ -66,7 +66,7 @@ This page list the different target of the OneArgo program.
 
 > BGC mission = 34 full BGC floats
 
-> Core mission = 67 Argo floats
+> Core mission = 69 Argo floats
 
 ## Southern Ocean (over 60°S)
 > Deep mission = 126 deep floats

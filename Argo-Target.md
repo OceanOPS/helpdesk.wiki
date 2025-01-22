@@ -124,3 +124,6 @@ This page list the different target of the OneArgo program.
 * TPOS Pacific North = 394 Argo floats (197 cells with double density floats target)
 * TPOS Pacific South = 208 Argo floats (154 cells with double density floats target)
 * WBC Australia = 118 Argo floats (59 cells with double density floats target)
+
+## Polar regions
+`en consertation avec les chairs de Argo Polaire - Ces nouvelles target redéfinirons les targets de Arctic et Antarctic`

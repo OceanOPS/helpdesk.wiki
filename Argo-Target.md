@@ -10,7 +10,7 @@ This page list the different target of the OneArgo program.
 ### Atlantic Ocean (from 60°N to 60°S and from 60°W to 30°E (marginal seas excluded)
 > Deep mission
 * Atlantic global = 276 deep floats
-* North Atlantic = 119 deep floats
+* North Atlantic = 119 deep floats 
 * South Atlantic = 157 deep floats
 
 > BGC mission
@@ -19,9 +19,9 @@ This page list the different target of the OneArgo program.
 * South Atlantic = 119 full BGC floats
 
 > Core mission
-* Atlantic global = 983 Argo floats
-* North Atlantic = 406 Argo floats
-* South Atlantic =  577 Argo floats
+* Atlantic global = 988 Argo floats
+* North Atlantic = 411 Argo floats `including 68 double density floats`
+* South Atlantic =  577 Argo floats `including 117 double density floats`
 
 ## Indian Ocean (from 90°W to 150°W, from 30°N to 60°S, marginal seas excluded)
 > Deep mission
@@ -36,30 +36,30 @@ This page list the different target of the OneArgo program.
 
 > Core mission
 * Indian global = 821 Argo floats
-* Indian North = 106 Argo floats
-* Indian South = 715 Argo floats
+* Indian North = 106 Argo floats `including 17 double density floats`
+* Indian South = 715 Argo floats `including 107 double density floats`
 
-## Pacific Ocean
+## Pacific Ocean - (from 60°N to 60°S, marginal seas excluded)
 > Deep Mission
 * Pacific global = 570 deep floats
-* NorthWest Pacific (120°W - 180°W, marginal seas excluded) =  105 deep floats
+* NorthWest Pacific (120°W - 180°W) =  105 deep floats
 * NorthEast Pacific (180°W - 102°E) = 156 deep floats
 * SouthWest Pacific (150°W - 159°E) = 125 deep floats
 * SouthEast Pacific (150°E - 60°E) = 184 deep floats
 
 > BGC mission
 * Pacific global = 425 full BGC floats
-* NorthWest Pacific (120°W - 180°W, marginal seas excluded) =  77 full BGC floats
+* NorthWest Pacific (120°W - 180°W) =  77 full BGC floats
 * NorthEast Pacific (180°W - 102°E) = 117 full BGC floats
 * SouthWest Pacific (150°W - 159°E) = 101 full BGC floats
 * SouthEast Pacific (150°E - 60°E) = 130 full BGC floats
 
 > Core mission
-* Pacific global = 2047 Argo floats
-* NorthWest Pacific (120°W - 180°W, marginal seas excluded) =  425 Argo floats
-* NorthEast Pacific (180°W - 102°E) = 558 Argo floats
-* SouthWest Pacific (150°W - 159°E) = 558 Argo floats
-* SouthEast Pacific (150°E - 60°E) =  506 Argo floats
+* Pacific global = 2057 Argo floats
+* NorthWest Pacific (120°W - 180°W) =  425 Argo floats `including 140 double density floats`
+* NorthEast Pacific (180°W - 102°E) = 548 Argo floats `including 109 double density floats`
+* SouthWest Pacific (150°W - 159°E) = 578 Argo floats `including 155 double density floats`
+* SouthEast Pacific (150°E - 60°E) =  506 Argo floats `including 60 double density floats`
 
 ## Arctic (over 60°N)
 > Deep mission = 21 deep floats
@@ -75,7 +75,7 @@ This page list the different target of the OneArgo program.
 
 > Core mission = 376 Argo floats
 
-## Marginal Seas (Mediteranean Sea, Gulf of Mexico, Caribean Sea, Yellow Sean, South China Sea, Indonisian Seas, Japan Sea)
+## Marginal Seas 
 > Deep mission = 16 deep floats
 * Gulf of Mexico = 1 deep float
 * Carribean Sea = 5 deep floats
@@ -94,8 +94,7 @@ This page list the different target of the OneArgo program.
 * Meridional China Sea = 6 full BGC floats
 * Indonesian Seas (Banda Sea and Celebe Sea) = 6 full BGC floats
 
-
-> Core mission = 224 Argo floats
+> Core mission (double density) = 224 Argo floats
 * Gulf of Mexico = 18 Argo floats
 * Caribean Sea = 38 Argo floats
 * Mediteranean Sea = 64 Argo floats
@@ -109,4 +108,19 @@ This page list the different target of the OneArgo program.
 * Meridional China Sea = 22 Argo floats
 * Indonesian Seas (Banda Sea and Celebe Sea) = 26 Argo floats
 
+## Double density regions (marginal seas excluded)
+> Atlantic Ocean
+* WBC Gulf Stream = 100 Argo floats (50 cells with double density floats target)
+* WBC Argentine = 186 Argo floats (93 cells with double density floats target)
+* WMC Aghulas = 34 Argo floats (17 cells with double density floats target)
+* TPOS Atlantic = 70 Argo floats (18 cells in the north and 17 cells in the south with doubled density float target)
 
+> Indian Ocean
+* TPOS India = 72 Argo floats (36 cells with double density floats target)
+* WBC Agulahs = 166 Argo floats (88 cells with double density floats target)
+
+> Pacific Ocean
+* WBC Kurishio = 104 Argo floats (52 cells with double density floats target)
+* TPOS Pacific North = 394 Argo floats (197 cells with double density floats target)
+* TPOS Pacific South = 208 Argo floats (154 cells with double density floats target)
+* WBC Australia = 118 Argo floats (59 cells with double density floats target)

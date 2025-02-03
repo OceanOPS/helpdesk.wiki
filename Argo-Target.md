@@ -269,27 +269,27 @@ This page list the different target of the OneArgo program.
 
 > Intensity = Argo floats deployed over 12 months
 
-##### Persic Sea = 2 Argo floats
+##### Persic Sea
 > Activity = 2 operational Argo floats
 
 > Intensity = Argo floats deployed over 12 months
 
-##### Okhostk Sea = 8 Argo floats
+##### Okhostk Sea
 > Activity = 8 operational Argo floats
 
 > Intensity = Argo floats deployed over 12 months
 
-##### Japan Sea = 16 Argo floats
+##### Japan Sea
 > Activity = 16 operational Argo floats
 
 > Intensity = Argo floats deployed over 12 months
 
-##### Meridional China Sea = 22 Argo floats
+##### Meridional China Sea
 > Activity = 22 operational Argo floats
 
 > Intensity = Argo floats deployed over 12 months
 
-##### Indonesian Seas (Banda Sea and Celebe Sea) = 26 Argo floats
+##### Indonesian Seas (Banda Sea and Celebe Sea)
 > Activity = 26 operational Argo floats
 
 > Intensity = Argo floats deployed over 12 months

@@ -8,122 +8,346 @@ This page list the different target of the OneArgo program.
 
 ## Implementation targets by Bassin
 ### Atlantic Ocean (from 60°N to 60°S and from 60°W to 30°E (marginal seas excluded)
-> Deep mission
-* Atlantic global = 276 deep floats
-* North Atlantic = 122 deep floats 
-* South Atlantic = 159 deep floats
+#### Deep mission
+> Activity 
+* Atlantic global = 276 operational deep floats
+* North Atlantic = 122 operational deep floats 
+* South Atlantic = 159 operational deep floats
+> Intensity
+* Atlantic global =  56 deep floats deployed over 12 months
+* North Atlantic =  24 deep floats deployed over 12 months
+* South Atlantic =  32 deep floats deployed over 12 months
 
-> BGC mission
-* Atlantic global = 216 full BGC floats
-* North Atlantic = 97 full BGC floats
-* South Atlantic = 119 full BGC floats
 
-> Core mission
-* Atlantic global = 988 Argo floats
-* North Atlantic = 411 Argo floats `including 68 double density floats`
-* South Atlantic =  577 Argo floats `including 117 double density floats`
+#### BGC mission
+> Activity
+* Atlantic global = 216 operational full BGC floats
+* North Atlantic = 97 operational full BGC floats
+* South Atlantic = 119 operational full BGC floats
+> Intensity
+* Atlantic global = full BGC floats deployed over 12 months
+* North Atlantic = full BGC floats deployed over 12 months
+* South Atlantic = full BGC floats deployed over 12 months
 
-## Indian Ocean (from 90°W to 150°W, from 30°N to 60°S, marginal seas excluded)
-> Deep mission
-* Indian global = 257 deep floats
-* Indian North = 30 deep floats
-* Indian South = 217 deep floats
+#### Core mission
+> Activity
+* Atlantic global = 988 operational Argo floats
+* North Atlantic = 411 operational Argo floats `including 68 double density floats`
+* South Atlantic =  577 operational Argo floats `including 117 double density floats`
+> Intensity
+* Atlantic global =  Argo floats deployed over 12 months
+* North Atlantic = Argo floats deployed over 12 months
+* South Atlantic =  Argo floats deployed over 12 months
 
-> BGC mission
-* Indian global = 190 full BGC floats
-* Indian North = 29 full BGC floats
-* Indian South = 161 full BGC floats
+### Indian Ocean (from 90°W to 150°W, from 30°N to 60°S, marginal seas excluded)
+#### Deep mission
+> Activity
+* Indian global = 257 operational deep floats
+* North Indian = 30 operational deep floats
+* South Indian = 217 operational deep floats
+> Intensity
+* Indian global =  deep floats deployed over 12 months deployed over 12 months
+* North Indian =  deep floats deployed over 12 months deployed over 12 months
+* South Indian =  deep floats deployed over 12 months deployed over 12 months
 
-> Core mission
-* Indian global = 821 Argo floats
-* Indian North = 106 Argo floats `including 17 double density floats`
-* Indian South = 715 Argo floats `including 107 double density floats`
+#### BGC mission
+> Activity
+* Indian global = 190 operational full BGC floats
+* Indian North = 29 operational full BGC floats
+* Indian South = 161 operational full BGC floats
+> Intensity
+* Indian global = full BGC floats deployed over 12 months deployed over 12 months
+* Indian North = full BGC floats deployed over 12 months deployed over 12 months
+* Indian South = full BGC floats deployed over 12 months deployed over 12 months
 
-## Pacific Ocean - (from 60°N to 60°S, marginal seas excluded)
-> Deep Mission
-* Pacific global = 579 deep floats
-* NorthWest Pacific (120°W - 180°W) =  105 deep floats
-* NorthEast Pacific (180°W - 102°E) = 159 deep floats
-* SouthWest Pacific (150°W - 159°E) = 128 deep floats
-* SouthEast Pacific (150°E - 60°E) = 187 deep floats
+#### Core mission
+> Activity
+* Indian global = 821 operational Argo floats
+* Indian North = 106 operational Argo floats `including 17 double density floats`
+* Indian South = 715 operational Argo floats `including 107 double density floats`
+> Intensity
+* Indian global = Argo floats deployed over 12 months deployed over 12 months
+* Indian North = Argo floats deployed over 12 months deployed over 12 months
+* Indian South = Argo floats deployed over 12 months deployed over 12 months
 
-> BGC mission
+### Pacific Ocean - (from 60°N to 60°S, marginal seas excluded)
+
+#### Deep Mission
+> Activity
+* Pacific global = 579 operational deep floats
+* NorthWest Pacific (120°W - 180°W) =  105 operational deep floats
+* NorthEast Pacific (180°W - 102°E) = 159 operational deep floats
+* SouthWest Pacific (150°W - 159°E) = 128 operational deep floats
+* SouthEast Pacific (150°E - 60°E) = 187 operational deep floats
+> Intensity
+* Pacific global = deep floats
+* NorthWest Pacific (120°W - 180°W) =  deep floats deployed over 12 months
+* NorthEast Pacific (180°W - 102°E) = deep floats deployed over 12 months
+* SouthWest Pacific (150°W - 159°E) = deep floats deployed over 12 months
+* SouthEast Pacific (150°E - 60°E) = deep floats deployed over 12 months
+
+#### BGC mission
+> Activity
 * Pacific global = 425 full BGC floats
 * NorthWest Pacific (120°W - 180°W) =  77 full BGC floats
 * NorthEast Pacific (180°W - 102°E) = 117 full BGC floats
 * SouthWest Pacific (150°W - 159°E) = 101 full BGC floats
 * SouthEast Pacific (150°E - 60°E) = 130 full BGC floats
+> Intensity
+* Pacific global =  full BGC floats deployed over 12 months
+* NorthWest Pacific (120°W - 180°W) = full BGC floats deployed over 12 months
+* NorthEast Pacific (180°W - 102°E) = full BGC floats deployed over 12 months
+* SouthWest Pacific (150°W - 159°E) = full BGC floats deployed over 12 months
+* SouthEast Pacific (150°E - 60°E) = full BGC floats deployed over 12 months
 
-> Core mission
-* Pacific global = 2057 Argo floats
+#### Core mission
+> Activity
+* Pacific global =  Argo floats deployed over 12 months
 * NorthWest Pacific (120°W - 180°W) =  425 Argo floats `including 140 double density floats`
 * NorthEast Pacific (180°W - 102°E) = 548 Argo floats `including 109 double density floats`
 * SouthWest Pacific (150°W - 159°E) = 578 Argo floats `including 155 double density floats`
 * SouthEast Pacific (150°E - 60°E) =  506 Argo floats `including 60 double density floats`
 
-## Arctic (over 60°N)
-> Deep mission = 21 deep floats
+> Intensity
 
-> BGC mission = 34 full BGC floats
+* Pacific global = 2057 Argo floats
+* NorthWest Pacific (120°W - 180°W) =  425 Argo floats deployed over 12 months
+* NorthEast Pacific (180°W - 102°E) = 548 Argo floats  deployed over 12 months
+* SouthWest Pacific (150°W - 159°E) = 578 Argo floats  deployed over 12 months
+* SouthEast Pacific (150°E - 60°E) =  506 Argo floats  deployed over 12 months
 
-> Core mission = 69 Argo floats
+### Arctic (over 60°N)
+#### Deep mission
+> Activity = 21 operational deep floats
 
-## Southern Ocean (over 60°S)
-> Deep mission = 131 deep floats
+> Intensity =  deep floats deployed over 12 months
 
-> BGC mission = 92 full BGC floats
+#### BGC mission 
+> Activity = 34 operational full BGC floats
 
-> Core mission = 376 Argo floats
+> Intensity = full BGC floats deployed over 12 months
 
-## Marginal Seas 
-> Deep mission = 25 deep floats
-* Gulf of Mexico = 2 deep float
-* Carribean Sea = 7 deep floats
-* Mediterannean Sea = 3 deep float
-* Japan Sea = 4 deep float
-* Meridional China Sea = 3 deep floats
-* Indonesian Seas (Banda Sea and Celebe Sea) = 6 deep floats
+#### Core mission 
+> Activity = 69 operational Argo floats
 
-> BGC mission = 43 full BGC floats
-* Gulf of Mexico = 3 full BGC floats
-* Carribean Sea = 6 full BGC floats
-* Mediterannean Sea = 14 full BGC floats
-* Black Sea = 3 full BGC floats
-* Baltic Sea = 2 full BGC floats
-* Japan Sea = 3 full BGC floats
-* Meridional China Sea = 6 full BGC floats
-* Indonesian Seas (Banda Sea and Celebe Sea) = 6 full BGC floats
+> Intensity = Argo floats deployed over 12 months
 
-> Core mission (double density) = 224 Argo floats
-* Gulf of Mexico = 18 Argo floats
-* Caribean Sea = 38 Argo floats
-* Mediteranean Sea = 64 Argo floats
-* Black Sea = 10 Argo floats
-* Batlic Sea = 8 Argo floats
-* Red Sea = 8 Argo floats
-* Gulf of Aden = 4 Argo floats
-* Persic Sea = 2 Argo floats
-* Okhostk Sea = 8 Argo floats
-* Japan Sea = 16 Argo floats
-* Meridional China Sea = 22 Argo floats
-* Indonesian Seas (Banda Sea and Celebe Sea) = 26 Argo floats
+### Southern Ocean (over 60°S)
+#### Deep mission
+> Activity = 131 Operational deep floats
+
+> Intensity = deep floats deployed over 12 months
+
+#### BGC mission
+> Activity = 92 operational full BGC floats
+
+> Intensity = full BGC float deployed over 12 months
+
+#### Core mission
+> Activity = 376 operational Argo floats
+
+> Intensity = Argo floats deployed over 12 months
+
+### Marginal Seas 
+#### Deep mission
+> Activity = 25 operational deep floats
+
+> Intensity = deep floats deployed over 12 months
+
+##### Gulf of Mexico
+> Activity = 2 operational deep floats
+
+> Intensity = deep floats deployed over 12 months
+
+##### Carribean Sea
+> Activity = 7 operational deep floats
+
+> Intensity = deep floats deployed over 12 months
+
+##### Mediterannean Sea 
+> Activity = 3 operational deep floats
+
+> Intensity = deep floats deployed over 12 months
+
+##### Japan Sea
+> Activity = 4 operational deep floats
+
+> Intensity = deep floats deployed over 12 months
+
+##### Meridional China Sea 
+> Activity = 3 operational deep floats
+
+> Intensity = deep floats deployed over 12 months
+
+##### Indonesian Seas (Banda Sea and Celebe Sea)
+> Activity = 6 operational deep floats
+
+> Intensity = deep floats deployed over 12 months
+
+### BGC mission
+> Activity = 43 operational full BGC floats
+
+> Intensity = full BGC floats deployed over 12 months
+
+##### Gulf of Mexico
+> Activity = 3 operational full BGC floats
+
+> Intensity = full BGC floats deployed over 12 months
+
+##### Carribean Sea
+> Activity = 6 operational full BGC floats
+
+> Intensity = full BGC floats deployed over 12 months
+
+##### Mediterannean Sea
+> Activity = 14 operational full BGC floats
+
+> Intensity = full BGC floats deployed over 12 months
+
+##### Black Sea
+> Activity = 3 operational full BGC floats
+
+> Intensity = full BGC floats deployed over 12 months
+
+##### Baltic Sea
+> Activity = 2 operational full BGC floats
+
+> Intensity = full BGC floats deployed over 12 months
+
+##### Japan Sea
+> Activity = 3 operational full BGC floats
+
+> Intensity = full BGC floats deployed over 12 months
+
+##### Meridional China Sea
+> Activity = 6 operational full BGC floats
+
+> Intensity = full BGC floats deployed over 12 months
+
+##### Indonesian Seas (Banda Sea and Celebe Sea)
+> Activity = 6 operational full BGC floats
+
+> Intensity = full BGC floats deployed over 12 months
+
+#### Core mission (double density)
+> Activity = 224 operational Argo floats
+
+> Intensity = Argo floats deployed over 12 months
+
+##### Gulf of Mexico
+> Activity = 18 operational Argo floats
+
+> Intensity = Argo floats deployed over 12 months
+
+##### Caribean Sea
+> Activity = 38 operational Argo floats
+
+> Intensity = Argo floats deployed over 12 months
+
+##### Mediteranean Sea
+> Activity = 64 operational Argo floats
+
+> Intensity = Argo floats deployed over 12 months
+
+##### Black Sea
+> Activity = 10 operational Argo floats
+
+> Intensity = Argo floats deployed over 12 months
+
+##### Batlic Sea
+> Activity = 8 operational Argo floats
+
+> Intensity = Argo floats deployed over 12 months
+
+##### Red Sea
+> Activity = 8 operational Argo floats
+
+> Intensity = Argo floats deployed over 12 months
+
+##### Gulf of Aden
+> Activity = 4 operational Argo floats
+
+> Intensity = Argo floats deployed over 12 months
+
+##### Persic Sea = 2 Argo floats
+> Activity = 2 operational Argo floats
+
+> Intensity = Argo floats deployed over 12 months
+
+##### Okhostk Sea = 8 Argo floats
+> Activity = 8 operational Argo floats
+
+> Intensity = Argo floats deployed over 12 months
+
+##### Japan Sea = 16 Argo floats
+> Activity = 16 operational Argo floats
+
+> Intensity = Argo floats deployed over 12 months
+
+##### Meridional China Sea = 22 Argo floats
+> Activity = 22 operational Argo floats
+
+> Intensity = Argo floats deployed over 12 months
+
+##### Indonesian Seas (Banda Sea and Celebe Sea) = 26 Argo floats
+> Activity = 26 operational Argo floats
+
+> Intensity = Argo floats deployed over 12 months
 
 ## Double density regions (marginal seas excluded)
-> Atlantic Ocean
-* WBC Gulf Stream = 100 Argo floats (50 cells with double density floats target)
-* WBC Argentine = 186 Argo floats (93 cells with double density floats target)
-* WMC Aghulas = 34 Argo floats (17 cells with double density floats target)
-* TPOS Atlantic = 70 Argo floats (18 cells in the north and 17 cells in the south with doubled density float target)
+### Atlantic Ocean
+* WBC Gulf Stream
+> Activity = 100 operational Argo floats (50 cells with double density floats target)
+
+> Intensity = Argo floats deployed over 12 months
+
+* WBC Argentine
+> Activity = 186 operational Argo floats (93 cells with double density floats target)
+
+> Intensity = Argo floats deployed over 12 months
+
+* WMC Aghulas
+> Activity = 34 operational Argo floats (17 cells with double density floats target)
+
+> Intensity = Argo floats deployed over 12 months
+
+* TPOS Atlantic
+> Activity = 70 operational Argo floats (18 cells in the north and 17 cells in the south with doubled density float target)
+
+> Intensity = Argo floats deployed over 12 months
 
 > Indian Ocean
-* TPOS India = 72 Argo floats (36 cells with double density floats target)
-* WBC Agulahs = 166 Argo floats (88 cells with double density floats target)
+* TPOS India
+> Activity = 72 operational Argo floats (36 cells with double density floats target)
+
+> Intensity = Argo floats deployed over 12 months
+
+* WBC Agulahs
+> Activity = 166 operational Argo floats (88 cells with double density floats target)
+
+> Intensity = Argo floats deployed over 12 months
 
 > Pacific Ocean
-* WBC Kurishio = 104 Argo floats (52 cells with double density floats target)
-* TPOS Pacific North = 394 Argo floats (197 cells with double density floats target)
-* TPOS Pacific South = 208 Argo floats (154 cells with double density floats target)
-* WBC Australia = 118 Argo floats (59 cells with double density floats target)
+* WBC Kurishio
+> Activity = 104 operational Argo floats (52 cells with double density floats target)
+
+> Intensity = Argo floats deployed over 12 months
+
+* TPOS Pacific North
+> Activity = 394 operational Argo floats (197 cells with double density floats target)
+
+> Intensity = Argo floats deployed over 12 months
+
+* TPOS Pacific South
+> Activity = 308 operational Argo floats (154 cells with double density floats target)
+
+> Intensity = Argo floats deployed over 12 months
+
+* WBC Australia
+> Activity = 118 operational Argo floats (59 cells with double density floats target)
+
+> Intensity = Argo floats deployed over 12 months
+
 
 ## Polar regions
 `en consertation avec les chairs de Argo Polaire - Ces nouvelles target redéfinirons les targets de Arctic et Antarctic`

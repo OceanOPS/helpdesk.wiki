@@ -296,54 +296,54 @@ This page list the different target of the OneArgo program.
 
 ## Double density regions (marginal seas excluded)
 ### Atlantic Ocean
-* WBC Gulf Stream
+#### WBC Gulf Stream
 > Activity = 100 operational Argo floats (50 cells with double density floats target)
 
 > Intensity = Argo floats deployed over 12 months
 
-* WBC Argentine
+#### WBC Argentine
 > Activity = 186 operational Argo floats (93 cells with double density floats target)
 
 > Intensity = Argo floats deployed over 12 months
 
-* WMC Aghulas
+#### WBC Aghulas
 > Activity = 34 operational Argo floats (17 cells with double density floats target)
 
 > Intensity = Argo floats deployed over 12 months
 
-* TPOS Atlantic
+#### TPOS Atlantic
 > Activity = 70 operational Argo floats (18 cells in the north and 17 cells in the south with doubled density float target)
 
 > Intensity = Argo floats deployed over 12 months
 
-> Indian Ocean
-* TPOS India
+### Indian Ocean
+#### TPOS India
 > Activity = 72 operational Argo floats (36 cells with double density floats target)
 
 > Intensity = Argo floats deployed over 12 months
 
-* WBC Agulahs
+#### WBC Agulahs
 > Activity = 166 operational Argo floats (88 cells with double density floats target)
 
 > Intensity = Argo floats deployed over 12 months
 
-> Pacific Ocean
-* WBC Kurishio
+### Pacific Ocean
+#### WBC Kurishio
 > Activity = 104 operational Argo floats (52 cells with double density floats target)
 
 > Intensity = Argo floats deployed over 12 months
 
-* TPOS Pacific North
+#### TPOS Pacific North
 > Activity = 394 operational Argo floats (197 cells with double density floats target)
 
 > Intensity = Argo floats deployed over 12 months
 
-* TPOS Pacific South
+#### TPOS Pacific South
 > Activity = 308 operational Argo floats (154 cells with double density floats target)
 
 > Intensity = Argo floats deployed over 12 months
 
-* WBC Australia
+#### WBC Australia
 > Activity = 118 operational Argo floats (59 cells with double density floats target)
 
 > Intensity = Argo floats deployed over 12 months

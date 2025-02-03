@@ -3,15 +3,15 @@
 This page list the different target of the OneArgo program.
 
 * OneArgo target: 4535 Argo floats - 1 float every 300km
-* Deep Argo target: 1256 deep floats - 1 float in 5°x5° degree
+* Deep Argo target: 1284 deep floats - 1 float in 5°x5° degree
 * BGC Argo target: 1000 floats equipped with 6 sensors - 1 float in 6°X6° degree
 
 ## Implementation targets by Bassin
 ### Atlantic Ocean (from 60°N to 60°S and from 60°W to 30°E (marginal seas excluded)
 > Deep mission
 * Atlantic global = 276 deep floats
-* North Atlantic = 119 deep floats 
-* South Atlantic = 157 deep floats
+* North Atlantic = 122 deep floats 
+* South Atlantic = 159 deep floats
 
 > BGC mission
 * Atlantic global = 216 full BGC floats
@@ -25,8 +25,8 @@ This page list the different target of the OneArgo program.
 
 ## Indian Ocean (from 90°W to 150°W, from 30°N to 60°S, marginal seas excluded)
 > Deep mission
-* Indian global = 254 deep floats
-* Indian North = 28 deep floats
+* Indian global = 257 deep floats
+* Indian North = 30 deep floats
 * Indian South = 217 deep floats
 
 > BGC mission
@@ -41,11 +41,11 @@ This page list the different target of the OneArgo program.
 
 ## Pacific Ocean - (from 60°N to 60°S, marginal seas excluded)
 > Deep Mission
-* Pacific global = 570 deep floats
+* Pacific global = 579 deep floats
 * NorthWest Pacific (120°W - 180°W) =  105 deep floats
-* NorthEast Pacific (180°W - 102°E) = 156 deep floats
-* SouthWest Pacific (150°W - 159°E) = 125 deep floats
-* SouthEast Pacific (150°E - 60°E) = 184 deep floats
+* NorthEast Pacific (180°W - 102°E) = 159 deep floats
+* SouthWest Pacific (150°W - 159°E) = 128 deep floats
+* SouthEast Pacific (150°E - 60°E) = 187 deep floats
 
 > BGC mission
 * Pacific global = 425 full BGC floats
@@ -69,20 +69,20 @@ This page list the different target of the OneArgo program.
 > Core mission = 69 Argo floats
 
 ## Southern Ocean (over 60°S)
-> Deep mission = 126 deep floats
+> Deep mission = 131 deep floats
 
 > BGC mission = 92 full BGC floats
 
 > Core mission = 376 Argo floats
 
 ## Marginal Seas 
-> Deep mission = 16 deep floats
-* Gulf of Mexico = 1 deep float
-* Carribean Sea = 5 deep floats
-* Mediterannean Sea = 1  deep float
-* Japan Sea = 1  deep float
-* Meridional China Sea = 3  deep floats
-* Indonesian Seas (Banda Sea and Celebe Sea) = 5  deep floats
+> Deep mission = 25 deep floats
+* Gulf of Mexico = 2 deep float
+* Carribean Sea = 7 deep floats
+* Mediterannean Sea = 3 deep float
+* Japan Sea = 4 deep float
+* Meridional China Sea = 3 deep floats
+* Indonesian Seas (Banda Sea and Celebe Sea) = 6 deep floats
 
 > BGC mission = 43 full BGC floats
 * Gulf of Mexico = 3 full BGC floats

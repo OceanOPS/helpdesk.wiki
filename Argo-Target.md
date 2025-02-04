@@ -64,7 +64,7 @@ Coverage measures the success of the program by counting the number of cells tha
 ### Indian Ocean (from 90°W to 150°W, from 30°N to 60°S, marginal seas excluded)
 #### Deep mission
 > Activity
-* Indian global = 257 operational deep floats
+* Indian global = 247 operational deep floats
 * North Indian = 30 operational deep floats
 * South Indian = 217 operational deep floats
 > Intensity

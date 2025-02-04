@@ -7,7 +7,7 @@ There are 4 implementations targets:
 ### Activity 
 Activity measure the number of operational floats and normalize against the target.
 ### Intensity
-Intensity measure the number of floats deployed annually and normalize it against the target.
+Intensity measure the number of floats deployed annually and normalize it against the target. We consider life expectency of 5 years for full BGC and Deep fleet and 5.5 for all Argo fleet.
 ### Density
 Density count the number of cells in the design appropriatly occupied by floats and normalize against the total number of cells in the design.
 ### Coverage 

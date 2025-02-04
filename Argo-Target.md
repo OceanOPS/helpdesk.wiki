@@ -32,7 +32,7 @@ Coverage measures the success of the program by counting the number of cells tha
 ### Atlantic Ocean (from 60°N to 60°S and from 60°W to 30°E (marginal seas excluded)
 #### Deep mission
 > Activity 
-* Atlantic global = 276 operational deep floats
+* Atlantic global = 281 operational deep floats
 * North Atlantic = 122 operational deep floats 
 * South Atlantic = 159 operational deep floats
 > Intensity

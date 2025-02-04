@@ -15,12 +15,17 @@ Coverage measures the success of the program by counting the number of cells tha
 
 * OneArgo target: 
 > Activity = 4535 operational Argo floats - 1 float every 300km
+
 > Intensity = 824 floats deployed annually (considering life expectency of the full Argo flaat of 5.5 years)
+
 * Deep Argo target 
 > Activity = 1284 operational deep floats - 1 float in 5°x5° degree
+
 > Intensity = 257 deep floats (considering life expectency of 5 years)
+
 * BGC Argo target
 > Activity = 1000 operational floats equipped with 6 sensors - 1 float in 6°X6° degree
+
 > Intensity = 200 full BGC floats (considering life expectency of 5 years)
 
 ## Implementation targets by Bassin

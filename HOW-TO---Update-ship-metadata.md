@@ -30,7 +30,7 @@ Example: This ship has been recommissioned, and changed its name, country and ca
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/d84c0bf5-8a50-4e40-8115-fed6e51d9d35)
 
 - Click on the "Edit" button on the bottom right of the Inspect window. 
-This is when the user specifies whether it is a recommission or not. **Here, for a ship recommission => Yes **
+<br>This is when the user specifies whether it is a recommission or not. **Here, for a ship recommission => Yes **
 ![image](https://github.com/user-attachments/assets/894a34f4-78af-4553-a6c0-163a91c6fee8)
 
 - Enter a recommission date (will be the "start date" of the new record and the "end date" of the previous one)

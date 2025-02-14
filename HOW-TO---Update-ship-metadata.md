@@ -13,7 +13,7 @@ The metadata recorded on a ship is incorrect (or missing) and must be corrected 
 Example: The call sign registered for this ship is wrong, the user has to correct it (ABCD -> EFGH):  
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/62542788-b2b3-44c4-aff1-419ae38a0f60)
 - Click on the "Edit" button on the bottom right of the Inspect window. 
-This is when the user specifies whether it is a recommission or not. Here, for a simple update => No 
+This is when the user specifies whether it is a recommission or not. **Here, for a simple update => No** 
 ![image](https://github.com/user-attachments/assets/894a34f4-78af-4553-a6c0-163a91c6fee8)
 
 - Update the field as required (here, the call sign) and click on "Save":
@@ -28,8 +28,8 @@ For any change of name, country, call sign, ... over ship lifetime, we recommend
 Example: This ship has been recommissioned, and changed its name, country and call sign. 
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/d84c0bf5-8a50-4e40-8115-fed6e51d9d35)
 
-- Click on the "Edit" button on the bottom right of the Inspect window
-This is when the user specifies whether it is a recommission or not. Here, for a ship recommission => Yes 
+- Click on the "Edit" button on the bottom right of the Inspect window. 
+This is when the user specifies whether it is a recommission or not. **Here, for a ship recommission => Yes **
 ![image](https://github.com/user-attachments/assets/894a34f4-78af-4553-a6c0-163a91c6fee8)
 
 - Enter a recommission date (will be the "start date" of the new record and the "end date" of the previous one)

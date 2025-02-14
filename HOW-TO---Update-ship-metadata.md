@@ -14,7 +14,7 @@ Example: The call sign registered for this ship is wrong, the user has to correc
 ![image](https://github.com/OceanOPS/helpdesk/assets/74649916/62542788-b2b3-44c4-aff1-419ae38a0f60)
 - Click on the "Edit" button on the bottom right of the Inspect window. 
 <br>This is when the user specifies whether it is a recommission or not. 
-<br>**Here, for a simple update => No** 
+**Here, for a simple update => No** 
 ![image](https://github.com/user-attachments/assets/894a34f4-78af-4553-a6c0-163a91c6fee8)
 
 - Update the field as required (here, the call sign) and click on "Save":

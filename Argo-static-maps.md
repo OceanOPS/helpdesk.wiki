@@ -9,19 +9,9 @@ Argo density represents the number of active floats for a particular mission (ex
 * Argo Core: Density includes all active Argo floats.
 * Argo Deep: Density includes all active Deep Argo floats.
 
-## Deep Argo density / Age 
-This map calculates the density of active floats (excluding those on the grey list) in each cell of the mission's design grid while considering the age of the floats to highlight regions in need.
-For Deep Argo, the following weights are applied to each float based on its age, reflecting the probability of its survival in the following year (Survival rate 2 - selection on Deep Argo deployed between 01.01.2018 and 31.12.2024):
-
-* AGE < 1 year (365 days): Weight = 1−0.18
-* 1 year ≤ AGE < 2 years: Weight = 1−0.10
-* 2 years ≤ AGE < 3 years: Weight = 1−0.15
-* 3 years ≤ AGE < 4 years: Weight = 1−0.25
-* 4 years ≤ AGE < 5 years: Weight = 1−0.11
-* 5 years ≤ AGE < 6 years: Weight = 1−0.12
-* 6 years ≤ AGE < 7 years: Weight = 1−0.15
-
-These weights are derived from the survival rates (_survival rate 2_) of Deep Argo floats deployed between January 1, 2018, and December 31, 2024.
+## Deep Argo projected density
+This map calculates the density of active floats (excluding those on the grey list) in each cell of the mission's design grid while considering the age of the floats to highlight regions in need. 
+Deployment plans are also consider, -4 months + 12 months of the calculation date of the map.
 
 ## Argo density / plan (Core, Deep, BGC)
 This map include the age and the deployment plans in the density computation. 

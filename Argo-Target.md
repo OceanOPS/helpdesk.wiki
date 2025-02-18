@@ -205,7 +205,7 @@ Coverage measures the success of the program by counting the number of cells tha
 
 > Intensity = 1 deep floats deployed over 12 months
 
-### BGC mission
+#### BGC mission
 > Activity = 43 operational full BGC floats
 
 > Intensity = 8 full BGC floats deployed over 12 months

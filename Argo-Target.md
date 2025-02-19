@@ -206,7 +206,7 @@ Coverage measures the success of the program by counting the number of cells tha
 > Intensity = 1 deep floats deployed over 12 months
 
 #### BGC mission
-> Activity = 43 operational full BGC floats
+> Activity = 46 operational full BGC floats
 
 > Intensity = 8 full BGC floats deployed over 12 months
 
@@ -216,7 +216,7 @@ Coverage measures the success of the program by counting the number of cells tha
 > Intensity = 1 full BGC floats deployed over 12 months
 
 ##### Carribean Sea
-> Activity = 6 operational full BGC floats
+> Activity = 7 operational full BGC floats
 
 > Intensity = 1 full BGC floats deployed over 12 months
 
@@ -236,7 +236,7 @@ Coverage measures the success of the program by counting the number of cells tha
 > Intensity = Not applicable
 
 ##### Japan Sea
-> Activity = 3 operational full BGC floats
+> Activity = 5 operational full BGC floats
 
 > Intensity = 1 full BGC floats deployed over 12 months
 

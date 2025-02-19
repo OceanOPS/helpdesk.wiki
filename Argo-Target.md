@@ -191,7 +191,7 @@ Coverage measures the success of the program by counting the number of cells tha
 > Intensity = 1 deep floats deployed over 12 months
 
 ##### Japan Sea
-> Activity = 2 operational deep floats
+> Activity = 3 operational deep floats
 
 > Intensity = 1 deep floats deployed over 12 months
 
@@ -201,7 +201,7 @@ Coverage measures the success of the program by counting the number of cells tha
 > Intensity = 1 deep floats deployed over 12 months
 
 ##### Indonesian Seas (Banda Sea and Celebe Sea)
-> Activity = 6 operational deep floats
+> Activity = 5 operational deep floats
 
 > Intensity = 1 deep floats deployed over 12 months
 

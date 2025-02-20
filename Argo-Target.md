@@ -3,7 +3,7 @@
 This page list the different implementation target of the OneArgo program.
 
 ## Definitions
-There are 4 implementations targets:
+There are 4 implementation indicators:
 ### Activity 
 Activity measure the number of operational floats and normalize against the target.
 ### Intensity

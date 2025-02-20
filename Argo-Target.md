@@ -14,6 +14,7 @@ Density count the number of cells in the design appropriatly occupied by floats 
 Coverage measures the success of the program by counting the number of cells that have been appropriately sampled and normalizing this value against the total number of cells in the design. For coverage, the target for OneArgo is set at 70%, rather than 100%, due to the variability in ocean dynamics. Given these dynamics, it is impossible to accurately sample every 3x3° cell in the design with the number of floats available.
 
 ## OneArgo global targets: 
+* Argo Core mission target
 > Activity = 4535 operational Argo floats - 1 float every 300km
 
 > Intensity = 824 floats deployed annually (considering life expectency of the full Argo flaat of 5.5 years)

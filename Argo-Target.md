@@ -32,13 +32,13 @@ Coverage measures the success of the program by counting the number of cells tha
 ### Atlantic Ocean (from 60°N to 60°S and from 60°W to 30°E (marginal seas excluded)
 #### Deep mission
 > Activity 
-* Atlantic global = 281 operational deep floats
+* Atlantic global = 286 operational deep floats
 * North Atlantic = 122 operational deep floats 
-* South Atlantic = 159 operational deep floats
+* South Atlantic = 164 operational deep floats
 > Intensity
-* Atlantic global =  56 deep floats deployed over 12 months
+* Atlantic global =  57 deep floats deployed over 12 months
 * North Atlantic =  24 deep floats deployed over 12 months
-* South Atlantic =  32 deep floats deployed over 12 months
+* South Atlantic =  33 deep floats deployed over 12 months
 
 
 #### BGC mission
@@ -64,23 +64,23 @@ Coverage measures the success of the program by counting the number of cells tha
 ### Indian Ocean (from 90°W to 150°W, from 30°N to 60°S, marginal seas excluded)
 #### Deep mission
 > Activity
-* Indian global = 247 operational deep floats
+* Indian global = 246 operational deep floats
 * North Indian = 30 operational deep floats
-* South Indian = 217 operational deep floats
+* South Indian = 216 operational deep floats
 > Intensity
-* Indian global = 51 deep floats deployed over 12 months deployed over 12 months
-* North Indian = 6 deep floats deployed over 12 months deployed over 12 months
-* South Indian = 45 deep floats deployed over 12 months deployed over 12 months
+* Indian global = 51 deep floats deployed over 12 months
+* North Indian = 6 deep floats deployed over 12 months
+* South Indian = 45 deep floats deployed over 12 months
 
 #### BGC mission
 > Activity
-* Indian global = 190 operational full BGC floats
+* Indian global = 189 operational full BGC floats
 * Indian North = 29 operational full BGC floats
-* Indian South = 161 operational full BGC floats
+* Indian South = 160 operational full BGC floats
 > Intensity
-* Indian global = 38 full BGC floats deployed over 12 months deployed over 12 months
-* Indian North = 6 full BGC floats deployed over 12 months deployed over 12 months
-* Indian South = 32 full BGC floats deployed over 12 months deployed over 12 months
+* Indian global = 38 full BGC floats deployed over 12 months 
+* Indian North = 6 full BGC floats deployed over 12 months
+* Indian South = 32 full BGC floats deployed over 12 months
 
 #### Core mission
 > Activity
@@ -96,31 +96,31 @@ Coverage measures the success of the program by counting the number of cells tha
 
 #### Deep Mission
 > Activity
-* Pacific global = 579 operational deep floats
-* NorthWest Pacific (120°W - 180°W) =  105 operational deep floats
+* Pacific global = 576 operational deep floats
+* NorthWest Pacific (120°W - 180°W) =  104 operational deep floats
 * NorthEast Pacific (180°W - 102°E) = 159 operational deep floats
-* SouthWest Pacific (150°W - 159°E) = 128 operational deep floats
-* SouthEast Pacific (150°E - 60°E) = 187 operational deep floats
+* SouthWest Pacific (150°W - 159°E) = 148 operational deep floats
+* SouthEast Pacific (150°E - 60°E) = 165 operational deep floats
 > Intensity
-* Pacific global = 116 deep floats
+* Pacific global = 115 deep floats deployed over 12 months
 * NorthWest Pacific (120°W - 180°W) = 21 deep floats deployed over 12 months
 * NorthEast Pacific (180°W - 102°E) = 32 deep floats deployed over 12 months
-* SouthWest Pacific (150°W - 159°E) = 26 deep floats deployed over 12 months
-* SouthEast Pacific (150°E - 60°E) = 37 deep floats deployed over 12 months
+* SouthWest Pacific (150°W - 159°E) = 30 deep floats deployed over 12 months
+* SouthEast Pacific (150°E - 60°E) = 33 deep floats deployed over 12 months
 
 #### BGC mission
 > Activity
 * Pacific global = 425 full BGC floats
-* NorthWest Pacific (120°W - 180°W) =  77 full BGC floats
-* NorthEast Pacific (180°W - 102°E) = 117 full BGC floats
-* SouthWest Pacific (150°W - 159°E) = 101 full BGC floats
-* SouthEast Pacific (150°E - 60°E) = 130 full BGC floats
+* NorthWest Pacific (120°W - 180°W) =  75 full BGC floats
+* NorthEast Pacific (180°W - 102°E) = 118 full BGC floats
+* SouthWest Pacific (150°W - 159°E) = 110 full BGC floats
+* SouthEast Pacific (150°E - 60°E) = 121 full BGC floats
 > Intensity
 * Pacific global = 85 full BGC floats deployed over 12 months
-* NorthWest Pacific (120°W - 180°W) = 16 full BGC floats deployed over 12 months
-* NorthEast Pacific (180°W - 102°E) = 23 full BGC floats deployed over 12 months
-* SouthWest Pacific (150°W - 159°E) = 20 full BGC floats deployed over 12 months
-* SouthEast Pacific (150°E - 60°E) = 26 full BGC floats deployed over 12 months
+* NorthWest Pacific (120°W - 180°W) = 15 full BGC floats deployed over 12 months
+* NorthEast Pacific (180°W - 102°E) = 24 full BGC floats deployed over 12 months
+* SouthWest Pacific (150°W - 159°E) = 22 full BGC floats deployed over 12 months
+* SouthEast Pacific (150°E - 60°E) = 24 full BGC floats deployed over 12 months
 
 #### Core mission
 > Activity
@@ -139,7 +139,7 @@ Coverage measures the success of the program by counting the number of cells tha
 
 ### Arctic (over 60°N)
 #### Deep mission
-> Activity = 21 operational deep floats
+> Activity = 22 operational deep floats
 
 > Intensity = 4 deep floats deployed over 12 months
 
@@ -173,7 +173,7 @@ Coverage measures the success of the program by counting the number of cells tha
 #### Deep mission
 > Activity = 23 operational deep floats
 
-> Intensity = 5 deep floats deployed over 12 months
+> Intensity = 6 deep floats deployed over 12 months
 
 ##### Gulf of Mexico
 > Activity = 2 operational deep floats
@@ -206,7 +206,7 @@ Coverage measures the success of the program by counting the number of cells tha
 > Intensity = 1 deep floats deployed over 12 months
 
 #### BGC mission
-> Activity = 46 operational full BGC floats
+> Activity = 45 operational full BGC floats
 
 > Intensity = 8 full BGC floats deployed over 12 months
 
@@ -221,7 +221,7 @@ Coverage measures the success of the program by counting the number of cells tha
 > Intensity = 1 full BGC floats deployed over 12 months
 
 ##### Mediterannean Sea
-> Activity = 14 operational full BGC floats
+> Activity = 13 operational full BGC floats
 
 > Intensity = 3 full BGC floats deployed over 12 months
 

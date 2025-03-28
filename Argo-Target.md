@@ -17,7 +17,19 @@ Coverage measures the success of the program by counting the number of cells tha
 * OneArgo Core mission target
 > Activity = 4535 operational Argo floats - 1 float every 300km + double density regions
 
-> Intensity = 824 floats deployed annually (considering life expectency of the full Argo flaat of 5.5 years)
+> Intensity = 824 floats deployed annually (considering life expectency of the full Argo fleet of 5.5 years)
+
+> > **_Global Argo mission_**
+
+> Activity = 3754 operational Argo floats - 1 float every 300km
+
+> Intensity = 683 floats deployed annually (considering life expectency of the full Argo fleet of 5.5 years)
+
+> > **_Double density mission_**
+
+> Activity = 781 operational Argo floats - 1 extra float every 300km in the double density regions
+
+> Intensity = 142 floats deployed annually (considering life expectency of the full Argo fleet of 5.5 years)
 
 * Deep Argo target 
 > Activity = 1284 operational deep floats - 1 float in 5°x5° degree
@@ -111,7 +123,7 @@ Coverage measures the success of the program by counting the number of cells tha
 
 #### BGC mission
 > Activity
-* Pacific global = 425 full BGC floats
+* Pacific global = 424 full BGC floats
 * NorthWest Pacific (120°W - 180°W) =  75 full BGC floats
 * NorthEast Pacific (180°W - 102°E) = 118 full BGC floats
 * SouthWest Pacific (150°W - 159°E) = 110 full BGC floats

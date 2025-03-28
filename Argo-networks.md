@@ -28,8 +28,9 @@ Any Argo float measuring at least 5 BGC parameters is considered as part of the 
 Computation is based on declared variable (not observed variables).
 ## Argo GO-BGC
 Any float deployed by one of the US GO-BGC programs is part of the network "Argo GO-BGC".
-## Argo BGC - <BGC VARIABLE>
-Any Argo float measuring the BGC variable is considered as part of the "Argo BGC - <BGC VARIABLE>" network.
+
+## Argo BGC - `VARIABLE`
+Any Argo float measuring the BGC variable is considered as part of the "Argo BGC - `VARIABLE`" network.
 
 Computation is based on observed variable (not declared variables).
 # Argo equivalent

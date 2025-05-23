@@ -11,6 +11,7 @@ Sometimes, the change in Argo NFP are not notified to OceanOPS and the list can 
 
 ### Notification details
 All Argo NFP receive a notification of any Argo deployment when float is notified at OceanOPS through the mailing list argo-notif@groups.wmo.int .
+This notification, titled `[WMO - argo-notif] New Argo Deployment Notification` contain the information related to the deployment. 
 
 ### How to update the Argo National Focal Points
 

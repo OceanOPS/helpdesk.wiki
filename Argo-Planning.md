@@ -34,9 +34,9 @@ There are several ways to upload deployment plan in the OceanOPS system that imp
 * When deployment plans are uploaded through the float editor/wizzard: TO BE COMPLETED
 * When deployment plans are uploaded through the gis editor: TO BE COMPLETED
 
-## When do we delete a plan? (**to be implemented**)
-* 4 month after the planned deployment date for a plan with a TMP* reference.
-* 1 year after the deployment date for the plan with WMO ID reference.
+## When do we delete a plan?
+* 2 month after the planned deployment date for a plan with a TMP* reference. This routine run every 27th of each month).
+* 2 year after the deployment date for the plan with WMO ID reference  (**to be implemented**).
 
 ## How do we notify the program? (**to be implemented**)
 * Deployment plan notifications are send the 1st of each month to program manager and data manager. 

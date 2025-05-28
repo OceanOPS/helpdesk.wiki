@@ -1,4 +1,4 @@
-# Argo Survival rate (to be improved)
+# Argo Survival rate
 
 ## Survival rate 1:
 For each age, we calculate the ratio between the number of deaths that occurred before this age and the total sample of individuals. Operational floats that have not yet reached this age are counted in the numerator. The denominator remains constant along the curve.

@@ -36,7 +36,6 @@ There are several ways to upload deployment plan in the OceanOPS system that imp
 
 ## When do we delete a plan?
 * 2 month after the planned deployment date for a plan with a TMP* reference. This routine run every 27th of each month).
-* 2 year after the deployment date for the plan with WMO ID reference  (**to be implemented**).
 
 ## How do we notify the program? (**to be implemented**)
 * Deployment plan notifications are send the 1st of each month to program manager and data manager. 

@@ -9,10 +9,10 @@ When a plan have a ship a deployment date and a location.
 When a float is notified.
 
 ## Operational
-When registered and we receive data younger than the activity criteria.
+When registered and data younger than the activity criteria available at GDAC.
 
 ## Inactive
-When we do not receive data younger than the activity criteria
+When data younger than the activity criteria not available at GDAC.
 
 ## Closed
 If Inactive for the duration of the closure criteria.

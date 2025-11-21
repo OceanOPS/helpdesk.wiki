@@ -8,6 +8,18 @@ This page describes the statistics display in the section Argo > Chart > Data Fl
 ## [survival rate 2](https://github.com/OceanOPS/helpdesk/wiki/survival_rate_2)
 
 ## Sensor Activity
+Methodology:
+For every cycle we compute the ratio of sensor delivering data (any quality) and sensor delivering bad data.
+We use the profil "parameter_quality = F" to assess bad data
+We compute 70 cycles only
+
+Note: 
+The expected behaviour of the curve would be to decline. However, there are several reason to see the curve improving.
+1) **Missing cycles**: If one or more cycles are missing this affect the total number of floats, which can cause the ratio to increase when back.
+2) **Sensors returning to good quality**: A sensor may produce bad data for one profile and good data for the next. When data quality improves, the ratio increases.
+3) **Floats with failed sensors reaching end of life**: When a float equipped with a sensor that was delivering bad data dies, the total number of floats decreases while the number of operational sensors stays the same. This also leads to an increase in the ratio.
+
+
 **SQL procedure** <br><br>
 The OBS_INFO.update_sensor_cycle_activity procedure runs daily to insert new rows to the oceanops.SENSOR_CYCLE table.
 1. Selection of the records from the OBS_ARGO_GDAC and OBS_ARGO_GDAC_VARIABLE tables: 

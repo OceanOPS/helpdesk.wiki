@@ -52,7 +52,15 @@ OceanOPS produce an alert for floats registered (i.e. notified at OceanOPS), wit
 ## Metadata warnings
 
 ## Ice detection procedure
+
+IN PROGRESS 
+
+
 OceanOPS is running an ice detection alert when float is approaching an ice covered area.
 We use this ice product https://noaadata.apps.nsidc.org/NOAA/G02135/
+
 When a float is approaching 100nm of an ice region, the procedure call an event 'iced' for the float.
+
 `This procedure has to be re-deployed since it is broken after migration in Feb 2024`
+
+Ideally we should use this ice event to turn the activity criterion to 365 days instead of 30 days.

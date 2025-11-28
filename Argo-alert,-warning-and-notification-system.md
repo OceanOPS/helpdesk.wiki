@@ -50,3 +50,9 @@ In terms of procedure, files are deposit on ifremer ftp server (argo gdac) and O
 ## No data (to be implemented)
 OceanOPS produce an alert for floats registered (i.e. notified at OceanOPS), with deployment date older than 2 months and not producing data. Floats with the "Ice_detection software" are excluded from the alerts.
 ## Metadata warnings
+
+## Ice detection procedure
+OceanOPS is running an ice detection alert when float is approaching an ice covered area.
+We use this ice product https://noaadata.apps.nsidc.org/NOAA/G02135/
+When a float is approaching 100nm of an ice region, the procedure call an event 'iced' for the float.
+`This procedure has to be re-deployed since it is broken after migration in Feb 2024`

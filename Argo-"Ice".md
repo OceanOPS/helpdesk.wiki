@@ -7,4 +7,4 @@ To allocate the "ice detection software" to a float, we look in the "SPECIAL_FEA
 We should look in the "TECHNICAL_param_name" and look for values with prefix "CONFIG_IceDetection". If it is there, then the "ice detection software" metadata should be turned on.
 
 ## Iced event
-see: 
+see: https://github.com/OceanOPS/helpdesk/wiki/Argo-alert,-warning-and-notification-system#ice-detection-procedure

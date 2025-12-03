@@ -7,6 +7,8 @@ The network Argo Core exclude floats tagged under Argo BGC, Argo Deep, Argo coas
 # Argo Deep
 Argo floats sampling below 2000m are part of the Argo Deep network.
 # Argo BGC
+`WARRNING : ` _For Argo BGC networks are allocated following "delete and update procedure" when STATUS is PROBABLE, COMFIRMED, REGISTERED, OPERATIONAL.  When status is INACTIVE or CLOSED, BGC networks are allocated following the "add only procedure". To deleate a network, it must be done directly._
+
 Argo BGC can measures the following parameters : chla, suspended particules, nitrate, oxygen, pH and downwelling irradiance in addition to temperature and salinity. To better assess the implementation of the Argo BGC network, we split it into sub-networks described below.
 
 Computation is based on declared variable (not observed variables).

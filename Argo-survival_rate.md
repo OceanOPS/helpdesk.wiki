@@ -12,7 +12,7 @@ For each age, we calculate the ratio between the number of deaths that occurred 
 
 **In French:** `Pour chaque âge, on calcule le rapport entre le nombre de décès survenus avant cet âge et le nombre de flotteurs opérationnels ayant atteint ou dépassé cet âge. Les flotteurs en vie n'ayant pas encore atteint cet âge ne sont comptabilisés ni au numérateur ni au dénominateur.`
 
-_Analyse/utilité: Ce taux de survie permet de calculer l'espérance de vie lorsque tous les flotteurs sont mort. Toutefois, si des flotteurs sont encore vivants, alors ce taux de survie ne sous-estimera l'espérance de vie de l'échantillon car les vivants ne seront pas pris en compte dans le calcul_
+_Analyse/utilité: Ce taux de survie permet de calculer l'espérance de vie lorsque tous les flotteurs sont mort. Toutefois, si des flotteurs sont encore vivants, alors ce taux de survie sous-estimera l'espérance de vie de l'échantillon car les vivants ne seront pas pris en compte dans le calcul_
 
 ## Survival rate 3:
 We focus only on the sub-sample of individuals who are capable of reaching a given age. Then, we calculate the ratio between the number of deaths and survivors among these individuals at that given age. This ratio gives the proportion of deaths among those capable of reaching this age.

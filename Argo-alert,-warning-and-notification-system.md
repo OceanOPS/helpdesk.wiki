@@ -1,7 +1,7 @@
 # IOC resolution notfications
 ## Deployment notification
 ### The IOC Resolution
-IOC Resolution XX-6 ([IOC, 1999](https://www.ocean-ops.org/share/Argo/Doc/IOC_Resolution_XX-6.pdf)) requested Argo implementers to notify, reasonably in advance and through appropriate channels, any Argo float deployment in the high seas that might drift into Member States EEZ.
+IOC Resolution XX-6 ([IOC, 1999](https://www.ocean-ops.org/share/Argo/Doc/IOC_Resolution_XX-6.pdf)) requested Argo implementers to notify, reasonably in advance and through appropriate channels, any Argo float deployment in the high seas that might drift into Member States EEZ. Guidelines detailed in the  IOC Resolution EC-XLI.4 ([IOC, 2007](https://argo.ucsd.edu/wp-content/uploads/sites/361/2021/09/EC-XLI.4.pdf)).
 
 Since 2018, the fifty-first session of the IOC Executive Council decided to allow the extention of Argo measurement capability to the 6 BGC variables. Official document is available here: [IOC resolution EC - LI](https://argo.ucsd.edu/wp-content/uploads/sites/361/2022/04/EC51-2A9-Argo-_e.pdf)
 
@@ -28,6 +28,12 @@ given coastal state.
 ### Notification details.
 The notification is send to the Program Manager of the program.
 The Argo National Focal Point contact details of the 12 countries are registerd in the [Argo National Focal Point user group](http://www.ocean-ops.org/board?t=Argo&groupid=22).
+
+## List of IOC resolutions
+* IOC Resolution XX-6 ([IOC, 1999](https://www.ocean-ops.org/share/Argo/Doc/IOC_Resolution_XX-6.pdf))
+* IOC Resolution EC-XLI.4 ([IOC, 2007](https://argo.ucsd.edu/wp-content/uploads/sites/361/2021/09/EC-XLI.4.pdf))
+* IOC Resolution EC-LI ([IOC, 2018](https://argo.ucsd.edu/wp-content/uploads/sites/361/2022/04/EC51-2A9-Argo-_e.pdf))
+
 # DMQC feedbacks
 ## argo greylist
 Coriolis is running analysis and QC check routinely. On a monthly basis, Coriolis send us a file with new float to be added to the grey list. This file must be processed by us.

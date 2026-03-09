@@ -1,19 +1,9 @@
 # Implementation
 ## Coverage
 
-* **Coverage** and **Coverage Sum** are two indicators used to assess the performance of Argo float observations.
+* **Coverage** and **Coverage Sum** and **Coverage potenatial** are three indicators used to assess the performance of Argo float observations.
 
-* **Coverage Sum** represents the average monthly coverage across all boxes. It is computed by taking the mean of the monthly coverage values for each individual box.
-
-* **Coverage** is also the average monthly coverage across all boxes but with an additional constraint: it is limited by the coverage target for each box. For example, if there are 4 observations in a box in a given month, but the target is 3, the Coverage for that box will only consider 3 observations, not the full 4.
-
-* The difference between **Coverage** and **Coverage Sum** can be interpreted as the potential for optimizing the array while maintaining the same level of activity.
-
-* Additionally, note that **Coverage** and **Covervage Sum** only includes data that is considered good for temperature and salinity (T/S) measurements.
-
-`The following paragraph is for the future implementation of Coverage `
-
-There are two coverage. The monthly coverage and the annual coverage: 
+## Monthly coverage and the annual coverage: 
 
 * Annual coverage is the mean of each monthly coverage.
 * Monthly coverage are computed every month. Monthly coverage are always computed in two steps:

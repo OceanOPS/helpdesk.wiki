@@ -39,6 +39,8 @@ This file is processed to update the OceanOPS system when needed with the extrac
 * for ice detection, we look for the "CONFIG_IceDetection_degC", that seems to be common to all float type. If this parameter is not empty, we consider this float has an ice avoidance algorithm active on board and the OOps data base is updated consequently.
 * Custimoization and special feature are updated in the OOps data base when value in the csv file exist.
 
+`Hardware and contributors fields are not treated yet by metadata manager.`
+
 **Default values**
 * CONFIG_ParkPressure_dbar, default : 1000 (CONFIG.drift_press) 
 * CONFIG_CycleTime_hours, default: 240 (CONFIG.cycle_time)  
@@ -46,3 +48,5 @@ This file is processed to update the OceanOPS system when needed with the extrac
 
 ## Automatisation
 This process is not automatise yet. Metadata extraction runs on the Argo TC computer and is launched manually. Metadata update runs on Metadata manager computer and is lauched when csv file ready.
+
+A report is produce every month to identify the number of update and the concerned floats. 

@@ -37,6 +37,7 @@ This file is processed to update the OceanOPS system when needed with the extrac
 * If no value in OOps and csv, the default value is used to update OOps data base.
 * For deep floats, the max profile pressure is updated only if the csv value exist, otherwise we leave it as it is. We do not use default value for max profile pressure for deep floats.  
 * for ice detection, we look for the "CONFIG_IceDetection_degC", that seems to be common to all float type. If this parameter is not empty, we consider this float has an ice avoidance algorithm active on board and the OOps data base is updated consequently.
+* Custimoization and special feature are updated in the OOps data base when value in the csv file exist.
 
 **Default values**
 * CONFIG_ParkPressure_dbar, default : 1000 (CONFIG.drift_press) 

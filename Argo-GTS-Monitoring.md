@@ -46,6 +46,10 @@ Bulletin Header are :
 * IOPL03
 * IOPX92
 
+For Argo floats submitted with BUFR format "TTAAii" is "IOPXii". 
+* IO = Data type: oceanographic information
+* PX = Argo BUFR
+* ii = bulletin sequence number (00-99) used to differentiate multiple bulletin of the same type.
 
 
 

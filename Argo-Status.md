@@ -11,7 +11,7 @@ When a float is notified.
 ## Operational
 When registered and data younger than the activity criteria available at GDAC.
 By default activity criteria is 30 days for all floats.
-When float latitude <=-65S and >=60N the activity criteria is switch to 365 days.
+When float latitude <=-65S and >=60N and the Ice Detection software is "activated" onboard the activity criteria is switch to 365 days.
 
 ## Inactive
 When data younger than the activity criteria not available at GDAC.

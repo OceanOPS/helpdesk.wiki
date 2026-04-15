@@ -32,7 +32,7 @@ We consider as "stock"/"float waiting for deployment opportunities", floats that
 * US (UW): 47.686 -122.25
 * France (IFREMER) : 48.360 -4.560
 * Poland (IOPAN) : 54.450 18.563
-* South Africa (Univ. of Cape Town): 18.461 -33.956
+* South Africa (Univ. of Cape Town): -33.956 18.461 
 
 Any addition of stock location should be reported in the following maps: 
 * plan by country

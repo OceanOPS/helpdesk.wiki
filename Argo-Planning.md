@@ -21,18 +21,18 @@ Note that the initial deployment date needed to request a WMOID is used to remov
 
 ## gis editor
 When ploting a map with plans.
-We consider as "stock"/"float waiting for deployment opportunities", floats that are registered with the following locations. Those corresponding to laboratories.
+We consider as "stock"/"float waiting for deployment opportunities", floats that are registered with the following locations. Those corresponding to laboratories (Lat Lon) in decimal degree.
 
-* JAPAN (JMA): 139.698  35.661
-* Korea: 129.079  35.075
-* Canadian east coast (Victoria University) : -123.296 48.468
-* US (PMEL) : -122.312 47.651
-* US (SIO) : -117.253 32.865
-* Australia (CSIRO, Hobart) : 147.338 -42.886
-* US (UW): -122.25 47.686
-* France (IFREMER) : -4.560 48.360
+* JAPAN (JMA): 35.661 139.698
+* Korea: 35.075 129.079
+* Canadian east coast (Victoria University) : 48.468 -123.296
+* US (PMEL) : 47.651 -122.312
+* US (SIO) : 32.865 -117.253
+* Australia (CSIRO, Hobart) : -42.886 147.338
+* US (UW): 47.686 -122.25
+* France (IFREMER) : 48.360 -4.560
 * Poland (IOPAN) : 54.450 18.563
-* South Africa (Univ. of Cape Town): -33.956 18.461
+* South Africa (Univ. of Cape Town): 18.461 -33.956
 
 Any addition of stock location should be reported in the following maps: 
 * plan by country

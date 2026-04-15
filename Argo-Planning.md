@@ -33,6 +33,8 @@ We consider as "stock"/"float waiting for deployment opportunities", floats that
 * France (IFREMER) : 48.360 -4.560
 * Poland (IOPAN) : 54.450 18.563
 * South Africa (Univ. of Cape Town): -33.956 18.461 
+* UK (NOC) : -1.395 50.893
+* Germany (BSH) :  9.967 53.546
 
 Any addition of stock location should be reported in the following maps: 
 * plan by country

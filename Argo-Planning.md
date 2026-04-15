@@ -32,6 +32,7 @@ We consider as stock floats that are registered with the following location corr
 * US (UW): -122.25 47.686
 * France (IFREMER) : -4.560 48.360
 * Poland (IOPAN) : 54.450 18.563
+* South Africa (Univ. of Cape Town): -33.956 18.461
 
 Any addition of stock location should be reported in the following maps: 
 * plan by country

@@ -21,7 +21,7 @@ Note that the initial deployment date needed to request a WMOID is used to remov
 
 ## gis editor
 When ploting a map with plans.
-We consider as stock floats that are registered with the following location corresponding to laboratories.
+We consider as "stock"/"float waiting for deployment opportunities", floats that are registered with the following location corresponding to laboratories.
 
 * JAPAN (JMA): 139.698  35.661
 * Korea: 129.079  35.075

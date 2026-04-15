@@ -23,7 +23,7 @@ Note that the initial deployment date needed to request a WMOID is used to remov
 When ploting a map with plans.
 We consider as "stock"/"float waiting for deployment opportunities", floats that are registered with the following locations. Those corresponding to laboratories (Lat Lon) in decimal degree.
 
-* JAPAN (JMA): 35.661 139.698
+* Japan (JMA): 35.661 139.698
 * Korea: 35.075 129.079
 * Canadian east coast (Victoria University) : 48.468 -123.296
 * US (PMEL) : 47.651 -122.312

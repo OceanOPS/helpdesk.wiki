@@ -5,7 +5,8 @@ All floats are part the Argo Global Networks (including Argo Equivalent) appart 
 # Argo Core
 The network Argo Core exclude floats tagged under Argo BGC, Argo Deep, Argo coastal, Argo Equivalent and Non Argo.
 # Argo Deep
-Argo floats sampling below 2000m are part of the Argo Deep network.
+Argo floats sampling below 2000m are part of the Argo Deep network. It is computed looking at the platform type = deep float
+
 # Argo BGC
 Argo BGC can measures the following parameters : chla, suspended particules, nitrate, oxygen, pH and downwelling irradiance in addition to temperature and salinity. To better assess the implementation of the Argo BGC network, we split it into sub-networks described below.
 

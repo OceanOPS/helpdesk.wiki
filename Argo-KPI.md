@@ -13,11 +13,11 @@ Step 1: Compute the number of observations per design element (Procedure update_
 Step 2: Compute coverage metrics. 
 
 We compute 3 different coverage metrics:
-* **Coverage (“Well-sampled” elements)**: 
+* **Coverage** (“Well-sampled” elements only):  
 Only count elements where the number of observations per month/(3*target) >=1/total number of elements. Note that this coverage is the continuity of the "coverage" indicator before evolution of the coverage metrics in 2026.
-* **Coverage, capped (Summed metric)**:  
+* **Coverage, sum**:  
 For each element, compute the number of observations per month/(3*target), capped at a maximum of 1. Then sum these values across all elements/total number of elements. Note that this coverage is the continuity of the "coverage, sum" indicator before the evolution of the coverage metrics in 2026.
-* **Coverage potential**:
+* **Coverage potential**:  
 For each element, compute the number of observations per month/(3*target), not capped at a maximum of 1. Then sum these values across all elements/total number of elements. This coverage provide a indication or the potential performance of Argo is the floats where perfectly distributed.
 
  

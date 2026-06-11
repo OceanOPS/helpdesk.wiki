@@ -27,13 +27,13 @@ Every month, the [index file](https://github.com/OceanOPS/helpdesk/wiki/Argo-Ind
 
 We need to check if the computation is re-done regularly (e.g. once a year) to take into account improvement in the overall data quality of the data base.
 
-# data uptake
-This plot is produced by Megan Scanderberg (SIO). She follow this methodology
-To find Argo papers, I search through : 
-(1) journal websites, 
-(2) papers citing by the Wong paper, 
-(3) google scholar for the word ‘argo’ anywhere in the text.  
-I then go through each article and discover if Argo data was actually used or just mentioned.  
+# Data uptake
+This plot is produced by Megan Scanderberg (SIO). She follow this methodology.  
+To find Argo papers, she search through :  
+1. journal websites, 
+2. papers citing by the Wong paper, 
+3. google scholar for the word ‘argo’ anywhere in the text.  
+4. I then go through each article and discover if Argo data was actually used or just mentioned.  
 If it was used in a data collection including other data like EN4, WOA, etc, I include the paper.
 
 After AST, it is recommended to ask her the update of the whole time serie (as some papers might pops up later and the procedure being revised).

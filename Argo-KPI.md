@@ -26,3 +26,15 @@ For each element, compute the number of observations per month/(3*target), not c
 Every month, the [index file](https://github.com/OceanOPS/helpdesk/wiki/Argo-Index-files#argo_synthetic-profile_detailled_indextxt) is checked and A quality profil are counted. The ratio between A quality profile and all profile is displayed in the quality KPI for all variables.
 
 We need to check if the computation is re-done regularly (e.g. once a year) to take into account improvement in the overall data quality of the data base.
+
+# data uptake
+This plot is produced by Megan Scanderberg (SIO). She follow this methodology
+To find Argo papers, I search through : 
+(1) journal websites, 
+(2) papers citing by the Wong paper, 
+(3) google scholar for the word ‘argo’ anywhere in the text.  
+I then go through each article and discover if Argo data was actually used or just mentioned.  
+If it was used in a data collection including other data like EN4, WOA, etc, I include the paper.
+
+After AST, it is recommended to ask her the update of the whole time serie (as some papers might pops up later and the procedure being revised).
+Then the data are send to OceanOPS metadata Clerk and updated.

@@ -77,5 +77,6 @@ OceanOPS is developing a notification center that will centralize the different 
 Note on alerte Behaviours:
 EEZ NARV : 
 
-EEA ARC : 
+EEZ ARC : 
+
 <img width="1280" height="720" alt="Argo Regulated Variable Alerts - behaviors" src="https://github.com/user-attachments/assets/9ecd9d9c-3b4f-4149-83e4-0946f11fc346" />

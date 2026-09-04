@@ -79,4 +79,6 @@ EEZ NARV :
 
 EEA ARC : 
  
+<img width="1097" height="616" alt="image" src="https://github.com/user-attachments/assets/b641fdd5-d5d8-4c2e-9f82-e292d54210c9" />
+
 <img width="1280" height="720" alt="Argo Regulated Variable Alerts - behaviors" src="https://github.com/user-attachments/assets/40f4e379-e80c-4f15-8079-47b313765e76" />

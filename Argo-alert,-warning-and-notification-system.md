@@ -59,9 +59,6 @@ OceanOPS produce an alert for floats registered (i.e. notified at OceanOPS), wit
 
 ## Ice detection procedure
 
-IN PROGRESS 
-
-
 OceanOPS is running an ice detection alert when float is approaching an ice covered area.
 We use this ice product https://noaadata.apps.nsidc.org/NOAA/G02135/
 
@@ -70,3 +67,16 @@ When a float is approaching 100nm of an ice region, the procedure call an event 
 `This procedure has to be re-deployed since it is broken after migration in Feb 2024`
 
 Ideally we should use this ice event to turn the activity criterion to 365 days instead of 30 days.
+
+`IN PROGRESS`
+
+OceanOPS is developing a notification center that will centralize the different notification about floats.
+[Alerte dashboard](https://www.ocean-ops.org/amrit-dashboard/alerts/alerts-table)
+[wiki](https://github.com/amrit-eu/notifications-center/wiki/AMRIT-notification-center-user-guide)
+
+Note on alerte Behaviours:
+EEZ NARV : 
+
+EEA ARC : 
+ 
+<img width="1280" height="720" alt="Argo Regulated Variable Alerts - behaviors" src="https://github.com/user-attachments/assets/40f4e379-e80c-4f15-8079-47b313765e76" />

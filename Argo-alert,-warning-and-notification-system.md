@@ -7,13 +7,16 @@ Since 2018, the fifty-first session of the IOC Executive Council decided to allo
 
 ### Implementation at OceanOPS
 To that end, Argo National Focal Points (NFPs) were designated by IOC Member States and WMO Members, following joint IOC-WMO circular letters, the latest is dated from 2026. The list and details of Argo NFPs is available at: http://www.ocean-ops.org/board?t=Argo&groupid=22 . Any update on Argo NFPs designation should be sent by IOC national delegations to the IOC secretariat: ioc-secretariat@unesco.org.
-Sometimes, the change in Argo NFP are not notified to OceanOPS and the list can not be up to date. The reference document of GOOS national focal points is available here: https://goosocean.org/document-list/182 .
+Sometimes, the change in Argo NFP are not notified to OceanOPS and the list can not be up to date. The reference document of GOOS national focal points is available here: **add archived letters repositories** (previously:  https://goosocean.org/document-list/182).
 
 ### Notification details
 All Argo NFP receive a notification of any Argo deployment when float is notified at OceanOPS through the mailing list argo-notif@groups.wmo.int .
 This notification, titled `[WMO - argo-notif] New Argo Deployment Notification` contain the information related to the deployment. 
 
 ### How to update the Argo National Focal Points
+ANFP can be updated through circular letter send by IOC/GOOS to its members. 
+Once the new ANFP is provided, the list http://www.ocean-ops.org/board?t=Argo&groupid=22 must be updated and the argo-notif@groups.wmo.int should also be updated.
+If an Argo national focal point is reqested to be changed outside of the process led by IOC. It is better to reach out with IOC to reach out with IOC and decide about the procedure in such case.
 
 ## EEZ notification
 ### The IOC Resolution

@@ -16,7 +16,10 @@ Note that argo-notif@groups.wmo.int is made of Argo NFP + other email addresses 
 
 ### How to update the Argo National Focal Points
 ANFP can be updated through circular letter send by IOC/GOOS to its members. 
-Once the new ANFP is provided, the list http://www.ocean-ops.org/board?t=Argo&groupid=22 must be updated and the argo-notif@groups.wmo.int should also be updated.
+Once the new ANFP is provided : 
+* the list http://www.ocean-ops.org/board?t=Argo&groupid=22 must be updated 
+* the argo-notif@groups.wmo.int must also be updated.
+
 If an Argo national focal point is reqested to be changed outside of the process led by IOC. It is better to reach out with IOC to reach out with IOC and decide about the procedure in such case.
 
 ## EEZ notification

@@ -37,6 +37,9 @@ Otherwise it is needed to go on-line as follow:
 See tutorial here: https://youtu.be/HR18zWUcJI8
 
 ### Method 2: OceanOPS Notification Center
+The OceanOPS notification center is the modernized way to manage alerts related to floats. It cover more than the EEZ warnings and is well introduce here: https://youtu.be/H8bHvY3KOLQ
+
+
 
 
 # What to do next ?

@@ -1,4 +1,4 @@
-# IOC Resolution EC XLI-4 procedure
+# IOC Resolution - implementation guildelines
 The following coastal states have requested to be informed reasonably in advance of the Argo floats that might drift into their EEZs:
 
 Argentina, Brazil, Chile, China, Ecuador, Egypt, Greece, India, Peru, Russian Federation, Tunisia and Turkey (as of June 2018).

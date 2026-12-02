@@ -3,7 +3,8 @@ The following coastal states have requested to be informed reasonably in advance
 
 Argentina, Brazil, Chile, China, Ecuador, Egypt, Greece, India, Peru, Russian Federation, Tunisia and Turkey (as of June 2018).
 
-https://argo.ucsd.edu/wp-content/uploads/sites/361/2024/10/[Resolution_EC-XLI_4-en.pdf](https://argo.ucsd.edu/wp-content/uploads/sites/361/2024/10/Resolution_EC-XLI_4-en.pdf)
+[IOC resolution XX-6](https://www.ocean-ops.org/share/Argo/Doc/IOC_Resolution_XX-6.pdf)
+[IOC resolution XLI-4](https://www.ocean-ops.org/share/Argo/Doc/XLI-4.pdf)
 
 # How does it work?
 Through a weekly check (every Friday), whenever floats are approaching the previously mentionned Member States maritime zones (distance between latest location and EEZ polygons < 100 nautical miles), a warning message is triggered and sent to the implementer, and the concerned floats are flagged.

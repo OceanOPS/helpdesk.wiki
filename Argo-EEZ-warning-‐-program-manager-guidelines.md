@@ -39,7 +39,12 @@ See tutorial here: https://youtu.be/HR18zWUcJI8
 ### Method 2: OceanOPS Notification Center
 The OceanOPS notification center is the modernized way to manage alerts related to floats. It cover more than the EEZ warnings and is well introduce here: https://youtu.be/H8bHvY3KOLQ
 
+1. Once you receive the email from the GOOS Notification center
+2. click "Open in Dashboard"
+3. click the "check button" to akcnowledge the alert
+4. Expolore the tool to do more about this alert.
 
+See tutorial here: https://youtu.be/HYvEcy9Givg?si=QV6aGPl2HPNxkqRn
 
 
 # What to do next ?

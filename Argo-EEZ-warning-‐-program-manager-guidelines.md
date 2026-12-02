@@ -42,7 +42,7 @@ The OceanOPS notification center is the modernized way to manage alerts related 
 1. Once you receive the email from the GOOS Notification center
 2. click "Open in Dashboard"
 3. click the "check button" to akcnowledge the alert
-4. Expolore the tool to do more about this alert.
+4. Remind that you can further explore the Notification center to do more action related to this alert.
 
 See tutorial here: https://youtu.be/HYvEcy9Givg?si=QV6aGPl2HPNxkqRn
 
